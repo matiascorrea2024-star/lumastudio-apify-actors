@@ -1,0 +1,43 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string"
+      },
+      "httpStatus": {
+        "type": "integer"
+      },
+      "techCount": {
+        "type": "integer"
+      },
+      "technologies": {
+        "type": "array"
+      },
+      "byCategory": {
+        "type": "object"
+      },
+      "serverHeader": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Detected Tech Stack",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "techCount",
+          "technologies",
+          "serverHeader"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

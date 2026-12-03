@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string"
+      },
+      "geoScore": {
+        "type": "integer"
+      },
+      "grade": {
+        "type": "string"
+      },
+      "hasLlmsTxt": {
+        "type": "boolean"
+      },
+      "hasLlmsFullTxt": {
+        "type": "boolean"
+      },
+      "searchBotsAllowedCount": {
+        "type": "integer"
+      },
+      "gaps": {
+        "type": "array"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "GEO Readiness Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "geoScore",
+          "grade",
+          "hasLlmsTxt",
+          "hasLlmsFullTxt",
+          "searchBotsAllowedCount",
+          "gaps"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

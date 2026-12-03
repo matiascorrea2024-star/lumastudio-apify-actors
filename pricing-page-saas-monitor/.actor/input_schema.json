@@ -1,0 +1,35 @@
+{
+  "title": "SaaS Pricing Page Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Pricing page URLs",
+      "type": "array",
+      "description": "List of SaaS, software, or agency pricing page URLs to extract and fingerprint.",
+      "editor": "stringList",
+      "prefill": [
+        "https://matiascorrea2024-star.github.io/lumastudio-seo-tools/"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent page fetches (1 to 15).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

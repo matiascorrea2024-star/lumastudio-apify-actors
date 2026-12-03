@@ -1,0 +1,35 @@
+{
+  "title": "Website Tech Stack Detector Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of HTTP/HTTPS website URLs to fingerprint.",
+      "editor": "stringList",
+      "prefill": [
+        "https://lumagoods.store/"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent domain fetches (1 to 20).",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

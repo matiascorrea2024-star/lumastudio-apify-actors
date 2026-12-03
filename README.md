@@ -1,8 +1,8 @@
 # LumaStudio Apify Store Actors (`lumastudio-apify-actors`)
 
-Six ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors built in Node.js 20 + Cheerio (256 MB RAM footprint, AI-agent / Apify MCP & n8n ready).
+Nine ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors built in Node.js 20 + Cheerio (256 MB RAM footprint, AI-agent / Apify MCP & n8n ready).
 
-## Actors Included (All Live on Apify Store under `lunastudio`)
+## Actors Included (All Built & Monetized under `lunastudio`)
 
 | # | Actor Directory | Event Charged (`ok: true` only) | What It Does |
 |---|---|---|---|
@@ -12,6 +12,9 @@ Six ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors bui
 | 4 | [`website-contact-social-extractor/`](./website-contact-social-extractor) | `site-enriched` ($10/1k) | Extracts public business emails (junk/noreply filtered), `tel:` phones, LinkedIn/X/Instagram/YouTube/GitHub/TikTok links, `/contact` fallback, and CMS/ecommerce tech stack. |
 | 5 | [`security-headers-ssl-auditor/`](./security-headers-ssl-auditor) | `domain-audited` ($15/1k) | Grades A–F HTTPS, HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, and live DNS `SPF` + `DMARC` email authentication records. |
 | 6 | [`sitemap-broken-links-auditor/`](./sitemap-broken-links-auditor) | `url-checked` ($10/1k) | Expands `sitemap.xml` & nested `<sitemapindex>` files and checks every URL for HTTP 200/301/404/500 status, redirects, and TTFB latency. |
+| 7 | [`llms-txt-ai-readiness-auditor/`](./llms-txt-ai-readiness-auditor) | `domain-geo-audited` ($15/1k) | Audits `/llms.txt`, `/llms-full.txt`, 10 AI crawler policies in `robots.txt` (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `OAI-SearchBot`), JSON-LD richness, GEO Score (0–100), and starter `llms.txt` drafts. |
+| 8 | [`website-tech-stack-detector/`](./website-tech-stack-detector) | `site-fingerprinted` ($10/1k) | Zero-browser bulk Wappalyzer-style tech stack detector covering 75+ ecommerce platforms, CMS, frontend frameworks, analytics pixels, marketing automation, payments, CDNs, reviews, and GDPR CMPs. |
+| 9 | [`pricing-page-saas-monitor/`](./pricing-page-saas-monitor) | `pricing-page-checked` ($15/1k) | Extracts SaaS pricing tiers, currencies, amounts, billing periods, trial/freemium/annual-discount flags, and deterministic SHA-256 `pricingFingerprint` for change-alert workflows. |
 
 ## Security & Reliability
 - Shared `src/safe_net.js` blocks private/loopback/ULA/link-local/CGNAT IPv4 & IPv6 targets (with `dns.lookup` + manual redirect validation <=5 hops), enforces strict `AbortController` timeouts, and bounds response reads to `2 MB`.

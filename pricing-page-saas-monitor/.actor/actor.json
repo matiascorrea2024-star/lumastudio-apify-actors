@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "pricing-page-saas-monitor",
+  "title": "SaaS Pricing Page Extractor & Change Monitor",
+  "description": "Zero-browser competitive intelligence monitor: extracts pricing tiers, amounts, currencies, billing periods, trial/freemium/annual-discount flags, and a deterministic SHA-256 pricingFingerprint for change alerts.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

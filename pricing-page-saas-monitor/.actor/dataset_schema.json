@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string"
+      },
+      "pricingFingerprint": {
+        "type": "string"
+      },
+      "minPaidPrice": {
+        "type": "number"
+      },
+      "maxPaidPrice": {
+        "type": "number"
+      },
+      "currencies": {
+        "type": "array"
+      },
+      "hasFreeTrial": {
+        "type": "boolean"
+      },
+      "hasAnnualDiscount": {
+        "type": "boolean"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Pricing Intelligence Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "pricingFingerprint",
+          "minPaidPrice",
+          "maxPaidPrice",
+          "currencies",
+          "hasFreeTrial",
+          "hasAnnualDiscount"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

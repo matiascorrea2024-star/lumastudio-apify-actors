@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "website-tech-stack-detector",
+  "title": "Website Tech Stack & SaaS/Ecommerce Detector",
+  "description": "Fast, zero-browser bulk technology stack detector: identifies 75+ ecommerce platforms, CMS, frontend frameworks, analytics pixels, marketing automation, payment gateways, CDNs, review widgets, and GDPR CMPs.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

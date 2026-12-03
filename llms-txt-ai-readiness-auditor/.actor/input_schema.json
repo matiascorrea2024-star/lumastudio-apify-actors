@@ -1,0 +1,41 @@
+{
+  "title": "llms.txt & AI Search Readiness Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of website URLs to audit for /llms.txt, AI bot robots.txt policies, JSON-LD richness, and GEO score.",
+      "editor": "stringList",
+      "prefill": [
+        "https://lumagoods.store/"
+      ]
+    },
+    "generateDraft": {
+      "title": "Generate starter llms.txt draft if missing",
+      "type": "boolean",
+      "description": "When enabled, outputs a ready-to-use Markdown llms.txt starter draft for sites missing /llms.txt.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent domain audits (1 to 15).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}
