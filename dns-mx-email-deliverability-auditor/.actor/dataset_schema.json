@@ -1,0 +1,44 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": "string"
+      },
+      "deliverabilityScore": {
+        "type": "integer"
+      },
+      "grade": {
+        "type": "string"
+      },
+      "mailProvider": {
+        "type": "string"
+      },
+      "mxCount": {
+        "type": "integer"
+      },
+      "gaps": {
+        "type": "array"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Email Deliverability Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "deliverabilityScore",
+          "grade",
+          "mailProvider",
+          "mxCount",
+          "gaps"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "title": "RSS, Atom & JSON Feed Aggregator Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "feedUrls": {
+      "title": "Feed URLs (RSS / Atom / JSON)",
+      "type": "array",
+      "description": "List of RSS 2.0, Atom, or JSON Feed URLs to aggregate concurrently.",
+      "editor": "stringList",
+      "prefill": [
+        "https://github.blog/feed/"
+      ]
+    },
+    "includeKeywords": {
+      "title": "Include keywords (optional)",
+      "type": "array",
+      "description": "If provided, keep only articles containing at least one keyword in title, summary, or categories.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "excludeKeywords": {
+      "title": "Exclude keywords (optional)",
+      "type": "array",
+      "description": "Skip articles containing any of these keywords.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "sinceHours": {
+      "title": "Only articles published within last N hours",
+      "type": "integer",
+      "description": "Set to 0 to include all articles regardless of age; e.g., 24 for last 24 hours.",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 8760
+    },
+    "maxItemsPerFeed": {
+      "title": "Max items per feed",
+      "type": "integer",
+      "description": "Maximum number of matching articles to emit per feed (1 to 100).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent feed fetches (1 to 20).",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per feed fetch in milliseconds (3000 to 30000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "feedUrls"
+  ]
+}

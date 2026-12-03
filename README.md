@@ -1,6 +1,6 @@
 # LumaStudio Apify Store Actors (`lumastudio-apify-actors`)
 
-Nine ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors built in Node.js 20 + Cheerio (256 MB RAM footprint, AI-agent / Apify MCP & n8n ready).
+Twelve ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors built in Node.js 20 + Cheerio (256 MB RAM footprint, AI-agent / Apify MCP & n8n ready).
 
 ## Actors Included (All Built & Monetized under `lunastudio`)
 
@@ -15,6 +15,9 @@ Nine ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors bu
 | 7 | [`llms-txt-ai-readiness-auditor/`](./llms-txt-ai-readiness-auditor) | `domain-geo-audited` ($15/1k) | Audits `/llms.txt`, `/llms-full.txt`, 10 AI crawler policies in `robots.txt` (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `OAI-SearchBot`), JSON-LD richness, GEO Score (0–100), and starter `llms.txt` drafts. |
 | 8 | [`website-tech-stack-detector/`](./website-tech-stack-detector) | `site-fingerprinted` ($10/1k) | Zero-browser bulk Wappalyzer-style tech stack detector covering 75+ ecommerce platforms, CMS, frontend frameworks, analytics pixels, marketing automation, payments, CDNs, reviews, and GDPR CMPs. |
 | 9 | [`pricing-page-saas-monitor/`](./pricing-page-saas-monitor) | `pricing-page-checked` ($15/1k) | Extracts SaaS pricing tiers, currencies, amounts, billing periods, trial/freemium/annual-discount flags, and deterministic SHA-256 `pricingFingerprint` for change-alert workflows. |
+| 10 | [`dns-mx-email-deliverability-auditor/`](./dns-mx-email-deliverability-auditor) | `domain-deliverability-checked` ($10/1k) | Pure-DNS bulk email deliverability auditor: MX mail provider detection, SPF RFC-7208 lookup limits, DMARC enforcement, common DKIM selectors, BIMI & CAA. |
+| 11 | [`ecommerce-product-schema-extractor/`](./ecommerce-product-schema-extractor) | `product-extracted` ($15/1k) | Universal zero-browser product & offer extractor (Shopify, WooCommerce, BigCommerce, Magento): JSON-LD Product/ProductGroup + Open Graph price, currency, SKU, GTIN, stock, rating & images. |
+| 12 | [`rss-atom-news-feed-aggregator/`](./rss-atom-news-feed-aggregator) | `feed-aggregated` ($10/1k) | Bulk RSS 2.0, Atom & JSON Feed aggregator with HTML stripping, cross-feed URL deduplication, `includeKeywords`/`excludeKeywords` & `sinceHours` filtering. |
 
 ## Security & Reliability
 - Shared `src/safe_net.js` blocks private/loopback/ULA/link-local/CGNAT IPv4 & IPv6 targets (with `dns.lookup` + manual redirect validation <=5 hops), enforces strict `AbortController` timeouts, and bounds response reads to `2 MB`.

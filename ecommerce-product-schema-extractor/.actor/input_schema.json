@@ -1,0 +1,35 @@
+{
+  "title": "Universal Ecommerce Product Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Product Page URLs",
+      "type": "array",
+      "description": "List of ecommerce product page URLs to extract structured price, stock, SKU, GTIN, variants, and ratings from.",
+      "editor": "stringList",
+      "prefill": [
+        "https://lumagoods.store/products/complete-digital-planner-collection-printable"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent product page extractions (1 to 15).",
+      "default": 6,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

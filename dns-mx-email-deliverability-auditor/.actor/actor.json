@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "dns-mx-email-deliverability-auditor",
+  "title": "DNS MX, SPF, DMARC, DKIM & BIMI Email Auditor",
+  "description": "Ultra-fast zero-browser bulk email deliverability auditor: checks MX mail provider (Google Workspace, M365, Proofpoint, Zoho), SPF RFC-7208 lookup limits, DMARC enforcement, common DKIM selectors, BIMI & CAA.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

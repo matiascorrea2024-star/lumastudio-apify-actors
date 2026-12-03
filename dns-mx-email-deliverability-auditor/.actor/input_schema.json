@@ -1,0 +1,49 @@
+{
+  "title": "DNS Email Deliverability Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Domains or URLs",
+      "type": "array",
+      "description": "List of domain names, website URLs, or email addresses whose domains will be audited for MX, SPF, DMARC, DKIM, BIMI, and CAA.",
+      "editor": "stringList",
+      "prefill": [
+        "lumagoods.store",
+        "shopify.com"
+      ]
+    },
+    "dkimSelectors": {
+      "title": "DKIM selectors to probe",
+      "type": "array",
+      "description": "Optional list of up to 12 DKIM selectors to probe (defaults to google, selector1, selector2, default, k1, s1, s2, dkim, mail).",
+      "editor": "stringList",
+      "prefill": [
+        "google",
+        "selector1",
+        "selector2",
+        "default",
+        "k1"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent domain DNS audits (1 to 25).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "timeoutMs": {
+      "title": "DNS timeout (ms)",
+      "type": "integer",
+      "description": "Per-query DNS timeout in milliseconds (2000 to 15000).",
+      "default": 5000,
+      "minimum": 2000,
+      "maximum": 15000
+    }
+  },
+  "required": [
+    "domains"
+  ]
+}

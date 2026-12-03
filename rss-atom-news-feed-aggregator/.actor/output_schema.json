@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Aggregated Feed Summary",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Summary JSON",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "items": {
+      "type": "string",
+      "title": "Aggregated Articles",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

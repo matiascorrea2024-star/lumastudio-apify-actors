@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "ecommerce-product-schema-extractor",
+  "title": "Universal Ecommerce Product & Price Extractor",
+  "description": "Zero-browser universal ecommerce product extractor for Shopify, WooCommerce, BigCommerce, Magento & custom stores: extracts JSON-LD Product/ProductGroup/Offers + Open Graph price, currency, SKU, GTIN, stock, rating & images.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

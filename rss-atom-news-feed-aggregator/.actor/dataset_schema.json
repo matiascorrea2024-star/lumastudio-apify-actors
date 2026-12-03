@@ -1,0 +1,43 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "feedTitle": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "link": {
+        "type": "string"
+      },
+      "publishedAt": {
+        "type": "string"
+      },
+      "author": {
+        "type": "string"
+      },
+      "summary": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Aggregated Articles",
+      "transformation": {
+        "fields": [
+          "publishedAt",
+          "feedTitle",
+          "title",
+          "link",
+          "author"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

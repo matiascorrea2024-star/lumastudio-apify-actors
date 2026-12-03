@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string"
+      },
+      "platform": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "price": {
+        "type": "number"
+      },
+      "currency": {
+        "type": "string"
+      },
+      "availability": {
+        "type": "string"
+      },
+      "hasProductJsonLd": {
+        "type": "boolean"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Extracted Products",
+      "transformation": {
+        "fields": [
+          "name",
+          "price",
+          "currency",
+          "availability",
+          "platform",
+          "hasProductJsonLd",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

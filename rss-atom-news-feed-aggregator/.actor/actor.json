@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "rss-atom-news-feed-aggregator",
+  "title": "RSS, Atom & JSON News Feed Aggregator & Filter",
+  "description": "Ultra-fast zero-browser bulk RSS 2.0, Atom & JSON Feed aggregator: normalizes articles, strips HTML, deduplicates across feeds, and filters by include/exclude keywords and freshness window (sinceHours).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
