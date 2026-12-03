@@ -1,0 +1,15 @@
+{
+  "name": "sitemap-broken-links-auditor",
+  "version": "1.0.0",
+  "description": "Fast, SSRF-safe zero-browser technical SEO auditor: parses sitemap.xml (including namespaced & nested sitemap index files), deduplicates URLs, and checks every URL for HTTP 200/301/404/500 status, redirects, and TTFB latency.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT"
+}

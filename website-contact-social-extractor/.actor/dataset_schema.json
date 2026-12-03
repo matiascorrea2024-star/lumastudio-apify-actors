@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Contact & Social Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "emails",
+          "phones",
+          "techStack",
+          "contactPageUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "emails": {
+            "label": "Emails",
+            "format": "array"
+          },
+          "phones": {
+            "label": "Phones",
+            "format": "array"
+          },
+          "techStack": {
+            "label": "Tech Stack",
+            "format": "array"
+          },
+          "contactPageUrl": {
+            "label": "Contact Page",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Security Headers & Email Auth Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs or Domains to Audit",
+      "type": "array",
+      "description": "List of public URLs or domains to audit for HTTP security headers and DNS SPF/DMARC records.",
+      "editor": "stringList",
+      "default": [
+        "https://lumagoods.store/"
+      ],
+      "prefill": [
+        "https://lumagoods.store/"
+      ]
+    },
+    "checkEmailDns": {
+      "title": "Check DNS SPF & DMARC records",
+      "type": "boolean",
+      "description": "Resolves TXT records on the domain (with RFC-7489 parent-domain fallback) to verify SPF & DMARC email spoofing protection.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Parallel domain audits (1 to 10).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

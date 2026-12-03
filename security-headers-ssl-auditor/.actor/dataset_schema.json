@@ -1,0 +1,53 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Security Grade Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "grade",
+          "securityScore",
+          "hasSpf",
+          "hasDmarc",
+          "missingHeaders"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "grade": {
+            "label": "Grade",
+            "format": "text"
+          },
+          "securityScore": {
+            "label": "Score",
+            "format": "number"
+          },
+          "hasSpf": {
+            "label": "SPF",
+            "format": "boolean"
+          },
+          "hasDmarc": {
+            "label": "DMARC",
+            "format": "boolean"
+          },
+          "missingHeaders": {
+            "label": "Missing Headers",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

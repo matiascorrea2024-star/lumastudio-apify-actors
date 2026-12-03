@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "sitemap-broken-links-auditor",
+  "title": "XML Sitemap Extractor & HTTP Status / Broken Links Auditor",
+  "description": "Fast, SSRF-safe zero-browser technical SEO auditor: parses sitemap.xml (including namespaced & nested sitemap index files), deduplicates URLs, and checks every URL for HTTP 200/301/404/500 status, redirects, and TTFB latency.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

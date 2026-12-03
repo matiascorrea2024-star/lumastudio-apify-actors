@@ -1,0 +1,34 @@
+{
+  "title": "XML Sitemap & HTTP Status Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sitemapUrl": {
+      "title": "XML Sitemap URL",
+      "type": "string",
+      "description": "Public URL of a sitemap.xml or sitemap index file (e.g. https://example.com/sitemap.xml).",
+      "editor": "textfield",
+      "default": "https://matiascorrea2024-star.github.io/clearmindpress-web/sitemap.xml",
+      "prefill": "https://matiascorrea2024-star.github.io/clearmindpress-web/sitemap.xml"
+    },
+    "maxUrls": {
+      "title": "Max URLs to Audit",
+      "type": "integer",
+      "description": "Cap on the number of unique sitemap URLs to verify in one run (1 to 500).",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Parallel HTTP checks (1 to 10).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "sitemapUrl"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "website-contact-social-extractor",
+  "title": "Website Contact Email, Phone, Social & Tech Stack Extractor",
+  "description": "Fast, SSRF-safe zero-browser B2B lead enricher: extracts public business emails (filtering junk/noreply), phone numbers, LinkedIn/X/Instagram/YouTube/GitHub/TikTok links, contact page URL, and ecommerce/CMS tech stack.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "website-contact-social-extractor",
+  "version": "1.0.0",
+  "description": "Fast, SSRF-safe zero-browser B2B lead enricher: extracts public business emails (filtering junk/noreply), phone numbers, LinkedIn/X/Instagram/YouTube/GitHub/TikTok links, contact page URL, and ecommerce/CMS tech stack.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Website Contact & Social Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs or Domains",
+      "type": "array",
+      "description": "List of public business website URLs or domains to enrich (e.g. https://example.com).",
+      "editor": "stringList",
+      "default": [
+        "https://lumagoods.store/"
+      ],
+      "prefill": [
+        "https://lumagoods.store/"
+      ]
+    },
+    "checkContactPage": {
+      "title": "Also inspect linked /contact page if homepage has no email",
+      "type": "boolean",
+      "description": "When enabled, follows a same-origin contact/impressum (or about) link if no public email is found on the homepage.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Parallel HTTP requests (1 to 10).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Sitemap Health Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "health",
+          "redirected",
+          "ttfbMs",
+          "finalUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Sitemap URL",
+            "format": "link"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "health": {
+            "label": "Health",
+            "format": "text"
+          },
+          "redirected": {
+            "label": "Redirected",
+            "format": "boolean"
+          },
+          "ttfbMs": {
+            "label": "TTFB (ms)",
+            "format": "number"
+          },
+          "finalUrl": {
+            "label": "Final URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

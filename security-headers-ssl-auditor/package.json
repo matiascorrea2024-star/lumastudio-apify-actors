@@ -1,0 +1,14 @@
+{
+  "name": "security-headers-ssl-auditor",
+  "version": "1.0.0",
+  "description": "SSRF-safe zero-browser security posture auditor: grades HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, HTTPS enforcement, and live DNS SPF & DMARC email authentication records.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT"
+}
