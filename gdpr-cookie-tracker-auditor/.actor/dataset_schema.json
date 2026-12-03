@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "GDPR Risk Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "riskLevel",
+          "cmpDetected",
+          "trackersDetected",
+          "findings"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "riskLevel": {
+            "label": "Risk",
+            "format": "text"
+          },
+          "cmpDetected": {
+            "label": "CMP",
+            "format": "array"
+          },
+          "trackersDetected": {
+            "label": "Trackers",
+            "format": "array"
+          },
+          "findings": {
+            "label": "Findings",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

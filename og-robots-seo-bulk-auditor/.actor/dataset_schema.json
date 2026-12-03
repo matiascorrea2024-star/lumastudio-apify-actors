@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "SEO Audit Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "seoScore",
+          "canonicalStatus",
+          "noindex",
+          "issues"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "seoScore": {
+            "label": "SEO Score",
+            "format": "number"
+          },
+          "canonicalStatus": {
+            "label": "Canonical",
+            "format": "text"
+          },
+          "noindex": {
+            "label": "Noindex",
+            "format": "boolean"
+          },
+          "issues": {
+            "label": "Issues",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

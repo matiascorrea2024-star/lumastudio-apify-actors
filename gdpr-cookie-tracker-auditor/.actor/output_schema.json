@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Audit Results Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit Dataset Results",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

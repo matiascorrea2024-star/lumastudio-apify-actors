@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Store Audit Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "isShopify",
+          "overallScore",
+          "issuesCount",
+          "issues"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "isShopify": {
+            "label": "Shopify",
+            "format": "boolean"
+          },
+          "overallScore": {
+            "label": "Score",
+            "format": "number"
+          },
+          "issuesCount": {
+            "label": "Issues",
+            "format": "number"
+          },
+          "issues": {
+            "label": "Findings",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}
