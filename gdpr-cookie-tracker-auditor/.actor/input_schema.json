@@ -6,6 +6,7 @@
     "urls": {
       "title": "Website URLs to Audit",
       "type": "array",
+      "description": "List of public website URLs to inspect for pre-consent cookies, CMP banners, Consent Mode v2, and trackers.",
       "editor": "stringList",
       "default": [
         "https://matiascorrea2024-star.github.io/lumastudio-seo-tools/"
@@ -17,6 +18,7 @@
     "maxConcurrency": {
       "title": "Max Concurrency",
       "type": "integer",
+      "description": "Number of parallel HTTP audits to run simultaneously (1 to 10).",
       "default": 5,
       "minimum": 1,
       "maximum": 10

@@ -6,6 +6,7 @@
     "urls": {
       "title": "Page URLs to Audit",
       "type": "array",
+      "description": "List of public HTTP/HTTPS webpage URLs to audit for SEO, Open Graph, canonical, and JSON-LD.",
       "editor": "stringList",
       "default": [
         "https://matiascorrea2024-star.github.io/clearmindpress-web/"
@@ -17,11 +18,13 @@
     "checkRobotsAndSitemap": {
       "title": "Check robots.txt & /sitemap.xml per origin",
       "type": "boolean",
+      "description": "When enabled, probes each unique origin's /robots.txt (RFC-9309) and HEAD /sitemap.xml.",
       "default": true
     },
     "maxConcurrency": {
       "title": "Max Concurrency",
       "type": "integer",
+      "description": "Number of parallel HTTP audits to run simultaneously (1 to 10).",
       "default": 5,
       "minimum": 1,
       "maximum": 10
