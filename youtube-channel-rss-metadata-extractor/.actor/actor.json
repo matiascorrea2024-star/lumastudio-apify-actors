@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "youtube-channel-rss-metadata-extractor",
+  "title": "YouTube Channel RSS, Recent Views & Creator Emails",
+  "description": "Zero-browser YouTube creator intelligence extractor: resolves @handles or channel IDs, reads official YouTube Atom RSS for latest 15 videos, exact view counts, avg views, upload cadence & public business emails.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

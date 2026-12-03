@@ -1,0 +1,47 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "company": {
+        "type": "string"
+      },
+      "ats": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "department": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "isRemote": {
+        "type": "boolean"
+      },
+      "applyUrl": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Scraped Jobs",
+      "transformation": {
+        "fields": [
+          "company",
+          "title",
+          "department",
+          "location",
+          "isRemote",
+          "applyUrl"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

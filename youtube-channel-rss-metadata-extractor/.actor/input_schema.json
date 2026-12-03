@@ -1,0 +1,43 @@
+{
+  "title": "YouTube Channel RSS Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "channels": {
+      "title": "YouTube Channel IDs, @handles, or URLs",
+      "type": "array",
+      "description": "List of YouTube channel IDs (UC...), @handles, or channel URLs.",
+      "editor": "stringList",
+      "prefill": [
+        "UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      ]
+    },
+    "maxVideos": {
+      "title": "Max recent videos (1-15)",
+      "type": "integer",
+      "description": "Number of latest videos from the channel RSS feed to include (up to 15).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent channel extractions (1 to 12).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 12
+    },
+    "timeoutMs": {
+      "title": "Timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout per request in milliseconds (3000 to 25000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 25000
+    }
+  },
+  "required": [
+    "channels"
+  ]
+}

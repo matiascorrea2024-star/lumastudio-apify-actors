@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": "string"
+      },
+      "registrar": {
+        "type": "string"
+      },
+      "domainAgeDays": {
+        "type": "integer"
+      },
+      "daysUntilDomainExpiry": {
+        "type": "integer"
+      },
+      "sslValid": {
+        "type": "boolean"
+      },
+      "sslDaysRemaining": {
+        "type": "integer"
+      },
+      "sslIssuer": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Domain & SSL Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "registrar",
+          "domainAgeDays",
+          "daysUntilDomainExpiry",
+          "sslValid",
+          "sslDaysRemaining",
+          "sslIssuer"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

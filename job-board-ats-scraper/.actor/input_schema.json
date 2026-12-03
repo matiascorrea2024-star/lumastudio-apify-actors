@@ -1,0 +1,56 @@
+{
+  "title": "ATS Job Board Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "boards": {
+      "title": "ATS Board URLs or Shorthands",
+      "type": "array",
+      "description": "List of Greenhouse, Lever, or Ashby URLs or shorthands like greenhouse:stripe, lever:palantir, ashby:linear.",
+      "editor": "stringList",
+      "prefill": [
+        "ashby:linear"
+      ]
+    },
+    "keywords": {
+      "title": "Keyword filter (optional)",
+      "type": "array",
+      "description": "Keep only jobs matching any keyword in title, department, location, or description.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "remoteOnly": {
+      "title": "Remote jobs only",
+      "type": "boolean",
+      "description": "Filter results to remote-eligible roles only.",
+      "default": false
+    },
+    "maxJobsPerBoard": {
+      "title": "Max jobs per board",
+      "type": "integer",
+      "description": "Maximum number of matching jobs emitted per company board (1 to 500).",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent ATS board fetches (1 to 15).",
+      "default": 6,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout per board in milliseconds (3000 to 30000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "boards"
+  ]
+}

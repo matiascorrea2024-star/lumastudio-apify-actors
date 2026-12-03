@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "job-board-ats-scraper",
+  "title": "Greenhouse, Lever & Ashby ATS Job Board Scraper",
+  "description": "Zero-browser official public-JSON ATS job scraper for Greenhouse, Lever & Ashby career boards: extracts titles, departments, locations, remote flags, apply URLs & snippets with keyword/remote filters.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

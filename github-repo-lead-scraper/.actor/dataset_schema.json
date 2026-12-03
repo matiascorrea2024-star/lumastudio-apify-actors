@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "fullName": {
+        "type": "string"
+      },
+      "stars": {
+        "type": "integer"
+      },
+      "forks": {
+        "type": "integer"
+      },
+      "language": {
+        "type": "string"
+      },
+      "homepage": {
+        "type": "string"
+      },
+      "ownerEmail": {
+        "type": "string"
+      },
+      "ownerTwitter": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Enriched GitHub Repos",
+      "transformation": {
+        "fields": [
+          "fullName",
+          "stars",
+          "forks",
+          "language",
+          "homepage",
+          "ownerEmail",
+          "ownerTwitter"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

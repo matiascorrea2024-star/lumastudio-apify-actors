@@ -1,0 +1,43 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "channelName": {
+        "type": "string"
+      },
+      "channelId": {
+        "type": "string"
+      },
+      "recentVideoCount": {
+        "type": "integer"
+      },
+      "avgRecentViews": {
+        "type": "integer"
+      },
+      "latestPublishedAt": {
+        "type": "string"
+      },
+      "contactEmailsFound": {
+        "type": "array"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "YouTube Creators",
+      "transformation": {
+        "fields": [
+          "channelName",
+          "avgRecentViews",
+          "recentVideoCount",
+          "latestPublishedAt",
+          "contactEmailsFound"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

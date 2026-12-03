@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "domain-whois-rdap-ssl-checker",
+  "title": "Bulk Domain WHOIS (RDAP) Age & SSL Expiry Checker",
+  "description": "Zero-browser domain intelligence & uptime monitor: queries official IANA RDAP JSON for registrar, domain age, expiration date & nameservers + live TLS handshake for SSL validity, issuer & days remaining.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

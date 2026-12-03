@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "github-repo-lead-scraper",
+  "title": "GitHub Repo Intelligence & Maintainer Lead Enricher",
+  "description": "Zero-browser GitHub repository & maintainer lead enricher: extracts stars, forks, language, license, topics, homepage, recent commit activity, and maintainer company, blog, Twitter/X & public email.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

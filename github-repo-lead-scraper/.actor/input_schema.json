@@ -1,0 +1,48 @@
+{
+  "title": "GitHub Repo Lead Enricher Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "repos": {
+      "title": "GitHub Repositories",
+      "type": "array",
+      "description": "List of GitHub repository URLs or owner/repo slugs (e.g. matiascorrea2024-star/lumastudio-mcp-suite).",
+      "editor": "stringList",
+      "prefill": [
+        "matiascorrea2024-star/lumastudio-mcp-suite"
+      ]
+    },
+    "includeOwnerProfile": {
+      "title": "Enrich maintainer profile",
+      "type": "boolean",
+      "description": "Fetch the repository owner/organization profile for company, website, X/Twitter, location, and public email.",
+      "default": true
+    },
+    "githubToken": {
+      "title": "Optional GitHub PAT (for 5,000 req/hr)",
+      "type": "string",
+      "description": "Optional GitHub personal access token for high-volume runs beyond GitHub's 60 req/hr unauthenticated limit.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent repository enrichments (1 to 10).",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "timeoutMs": {
+      "title": "Timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout per request in milliseconds (3000 to 25000).",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 25000
+    }
+  },
+  "required": [
+    "repos"
+  ]
+}

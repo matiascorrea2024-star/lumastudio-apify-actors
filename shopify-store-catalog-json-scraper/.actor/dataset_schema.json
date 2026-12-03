@@ -1,0 +1,47 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "storeOrigin": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "price": {
+        "type": "number"
+      },
+      "compareAtPrice": {
+        "type": "number"
+      },
+      "inStock": {
+        "type": "boolean"
+      },
+      "vendor": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Shopify Products",
+      "transformation": {
+        "fields": [
+          "title",
+          "price",
+          "compareAtPrice",
+          "inStock",
+          "vendor",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

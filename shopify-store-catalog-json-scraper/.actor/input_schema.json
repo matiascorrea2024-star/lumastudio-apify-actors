@@ -1,0 +1,43 @@
+{
+  "title": "Shopify Store Catalog Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "storeUrls": {
+      "title": "Shopify Store URLs",
+      "type": "array",
+      "description": "List of public Shopify store domains or URLs (e.g. https://lumagoods.store).",
+      "editor": "stringList",
+      "prefill": [
+        "https://lumagoods.store"
+      ]
+    },
+    "maxProductsPerStore": {
+      "title": "Max products per store",
+      "type": "integer",
+      "description": "Maximum number of products to extract per store via pagination (1 to 1000).",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Concurrent store scrapers (1 to 10).",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "timeoutMs": {
+      "title": "Request timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout per page in milliseconds (3000 to 30000).",
+      "default": 15000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "storeUrls"
+  ]
+}

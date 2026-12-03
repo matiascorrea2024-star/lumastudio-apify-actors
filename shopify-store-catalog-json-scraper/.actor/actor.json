@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-store-catalog-json-scraper",
+  "title": "Fast Shopify Store Full Product Catalog Scraper",
+  "description": "Zero-browser, paginated Shopify catalog extractor: scrapes prices, compare-at discounts, variants, SKUs, stock availability, vendors, tags, images & descriptions from public Shopify /products.json feeds.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
