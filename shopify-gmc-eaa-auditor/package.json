@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT",
+  "name": "shopify-gmc-eaa-auditor",
+  "description": "Fast, SSRF-safe, zero-browser bulk auditor for Shopify & ecommerce stores: verifies Google Merchant Center Product/Return/Shipping JSON-LD schema, WCAG 2.2 / EU EAA compliance signals, and mobile hero LCP speed bottlenecks."
+}

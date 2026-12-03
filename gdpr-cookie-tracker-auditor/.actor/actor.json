@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "gdpr-cookie-tracker-auditor",
+  "title": "GDPR Pre-Consent Cookie, CMP & Third-Party Tracker Auditor",
+  "description": "SSRF-safe zero-browser GDPR & ePrivacy compliance scanner: inspects Set-Cookie headers across redirects prior to user consent, detects real CMP scripts/DOM banners, verifies Consent Mode v2 denied defaults, and flags pre-consent third-party trackers.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

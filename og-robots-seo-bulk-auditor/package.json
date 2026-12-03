@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT",
+  "name": "og-robots-seo-bulk-auditor",
+  "description": "High-speed SSRF-safe zero-browser SEO auditor: checks title/meta length, resolved canonical match/duplicates, Open Graph & X card tags, JSON-LD types, RFC-9309 robots.txt, and sitemap.xml status."
+}

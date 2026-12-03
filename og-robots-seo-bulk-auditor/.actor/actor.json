@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "og-robots-seo-bulk-auditor",
+  "title": "Bulk Open Graph, Canonical, Robots.txt & Sitemap SEO Auditor",
+  "description": "High-speed SSRF-safe zero-browser SEO auditor: checks title/meta length, resolved canonical match/duplicates, Open Graph & X card tags, JSON-LD types, RFC-9309 robots.txt, and sitemap.xml status.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

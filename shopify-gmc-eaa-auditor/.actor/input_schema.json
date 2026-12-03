@@ -1,0 +1,35 @@
+{
+  "title": "Shopify GMC Schema, EU EAA & Mobile LCP Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Store or Product URLs to Audit",
+      "type": "array",
+      "editor": "stringList",
+      "default": [
+        "https://lumagoods.store/"
+      ],
+      "prefill": [
+        "https://lumagoods.store/"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "timeoutMs": {
+      "title": "HTTP Timeout (ms)",
+      "type": "integer",
+      "default": 12000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

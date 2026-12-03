@@ -1,0 +1,33 @@
+{
+  "title": "Bulk SEO & Open Graph Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Page URLs to Audit",
+      "type": "array",
+      "editor": "stringList",
+      "default": [
+        "https://matiascorrea2024-star.github.io/clearmindpress-web/"
+      ],
+      "prefill": [
+        "https://matiascorrea2024-star.github.io/clearmindpress-web/"
+      ]
+    },
+    "checkRobotsAndSitemap": {
+      "title": "Check robots.txt & /sitemap.xml per origin",
+      "type": "boolean",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

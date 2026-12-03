@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT",
+  "name": "gdpr-cookie-tracker-auditor",
+  "description": "SSRF-safe zero-browser GDPR & ePrivacy compliance scanner: inspects Set-Cookie headers across redirects prior to user consent, detects real CMP scripts/DOM banners, verifies Consent Mode v2 denied defaults, and flags pre-consent third-party trackers."
+}
