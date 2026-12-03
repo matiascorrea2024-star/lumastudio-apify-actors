@@ -4,25 +4,46 @@
     "type": "object",
     "properties": {
       "storeOrigin": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "title": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "price": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "compareAtPrice": {
-        "type": "number"
+        "type": [
+          "number",
+          "null"
+        ]
       },
       "inStock": {
-        "type": "boolean"
+        "type": [
+          "boolean",
+          "null"
+        ]
       },
       "vendor": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "url": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       }
     }
   },

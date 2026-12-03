@@ -4,25 +4,46 @@
     "type": "object",
     "properties": {
       "fullName": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "stars": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "forks": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "language": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "homepage": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "ownerEmail": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "ownerTwitter": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       }
     }
   },

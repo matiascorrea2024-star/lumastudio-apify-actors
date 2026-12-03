@@ -4,25 +4,46 @@
     "type": "object",
     "properties": {
       "domain": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "registrar": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "domainAgeDays": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "daysUntilDomainExpiry": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "sslValid": {
-        "type": "boolean"
+        "type": [
+          "boolean",
+          "null"
+        ]
       },
       "sslDaysRemaining": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "sslIssuer": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       }
     }
   },

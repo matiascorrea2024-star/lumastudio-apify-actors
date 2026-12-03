@@ -4,25 +4,46 @@
     "type": "object",
     "properties": {
       "company": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "ats": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "title": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "department": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "location": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "isRemote": {
-        "type": "boolean"
+        "type": [
+          "boolean",
+          "null"
+        ]
       },
       "applyUrl": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       }
     }
   },

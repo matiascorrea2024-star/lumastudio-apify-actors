@@ -4,22 +4,40 @@
     "type": "object",
     "properties": {
       "channelName": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "channelId": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "recentVideoCount": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "avgRecentViews": {
-        "type": "integer"
+        "type": [
+          "integer",
+          "null"
+        ]
       },
       "latestPublishedAt": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "contactEmailsFound": {
-        "type": "array"
+        "type": [
+          "array",
+          "null"
+        ]
       }
     }
   },
