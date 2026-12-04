@@ -1,0 +1,29 @@
+{
+  "title": "Polymarket, Kalshi & Manifold Live Odds Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sources": {
+      "title": "Exchanges to Scrape",
+      "type": "array",
+      "description": "Prediction market platforms to query (polymarket, kalshi, manifold).",
+      "default": ["polymarket", "kalshi", "manifold"],
+      "editor": "json"
+    },
+    "query": {
+      "title": "Keyword Filter (Optional)",
+      "type": "string",
+      "description": "Filter active markets by topic or keyword (e.g. bitcoin, fed, election, ai). Leave blank for top trending markets by 24h volume.",
+      "default": "",
+      "editor": "textfield"
+    },
+    "maxMarketsPerSource": {
+      "title": "Max Markets Per Exchange",
+      "type": "integer",
+      "description": "Maximum active markets to extract per exchange (1-100).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 100
+    }
+  }
+}

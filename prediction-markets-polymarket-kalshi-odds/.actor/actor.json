@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "prediction-markets-polymarket-kalshi-odds",
+  "title": "Polymarket, Kalshi & Manifold Live Odds & Arbitrage Scraper",
+  "description": "Zero-browser real-time prediction markets extractor: scrapes active Polymarket (Gamma), Kalshi (v2), and Manifold Markets binary odds, bid/ask spreads, 24h volume, liquidity & cross-market arbitrage divergences.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
