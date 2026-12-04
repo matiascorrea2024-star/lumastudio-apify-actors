@@ -4,3 +4,10 @@ Zero-browser DevTool B2B lead enrichment and open-source intelligence Actor usin
 
 ## Pay-Per-Event Pricing (`$4 / 1,000 repositories`)
 Billed strictly per successfully enriched repository (`ok: true`). Rate-limited or missing repos are never billed.
+
+---
+
+## Need a Custom n8n / Python / Supabase Data Pipeline?
+If your team needs this data synced automatically into Airtable, Supabase, Slack, or a CRM (with zero-duplicate Upserts and scheduled reconciliation), book a fixed-price **24–48h Custom Automation Sprint** (PayPal / Card / Payoneer USD ACH) or test our free idempotent n8n generator:
+- **Free n8n Webhook + Deduplication JSON Generator:** https://matiascorrea2024-star.github.io/lumastudio-seo-tools/n8n-webhook-dedup-generator.html
+- **Fixed-Price 24–48h Automation & Shopify Shield Sprint:** https://matiascorrea2024-star.github.io/lumastudio-seo-tools/shopify-shield.html
