@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Apple App Store Reviews Output",
+  "properties": {
+    "reviews": {
+      "type": "string",
+      "title": "Extracted iOS App Store Reviews Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

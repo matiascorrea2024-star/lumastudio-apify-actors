@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "apple-app-store-reviews-scraper",
+  "title": "Apple App Store Reviews & Metadata Scraper (Multi-Country)",
+  "description": "Ultra-fast, zero-browser iOS App Store reviews and app metadata scraper across 50+ countries. Extracts ratings, review titles, full text, app versions, helpful votes, author names, and live iTunes metadata using official Apple public JSON feeds ($2 / 1,000 reviews).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
