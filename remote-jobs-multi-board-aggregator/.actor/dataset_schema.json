@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Remote Jobs Overview",
+      "transformation": {
+        "fields": ["source", "title", "company", "location", "salaryMin", "salaryMax", "publishedAt", "applyUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": { "label": "Board", "format": "text" },
+          "title": { "label": "Role", "format": "text" },
+          "company": { "label": "Company", "format": "text" },
+          "location": { "label": "Location", "format": "text" },
+          "salaryMin": { "label": "Min Salary", "format": "number" },
+          "salaryMax": { "label": "Max Salary", "format": "number" },
+          "publishedAt": { "label": "Published", "format": "text" },
+          "applyUrl": { "label": "Apply", "format": "link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Google News Search Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Search Queries",
+      "type": "array",
+      "description": "Keywords, brands, tickers, or Boolean search phrases to monitor in Google News.",
+      "editor": "stringList",
+      "default": ["artificial intelligence", "shopify"]
+    },
+    "timeRange": {
+      "title": "Time Range Filter",
+      "type": "string",
+      "description": "Restrict articles to the last 1h, 1d, 7d, 30d, or all.",
+      "enum": ["1h", "1d", "7d", "30d", "all"],
+      "default": "7d"
+    },
+    "country": {
+      "title": "Country Code (ISO-2)",
+      "type": "string",
+      "description": "Google News edition country (e.g., US, GB, CA, AU, ES, MX, DE, FR).",
+      "default": "US"
+    },
+    "language": {
+      "title": "Language Code",
+      "type": "string",
+      "description": "Google News language code (e.g., en, es, de, fr, pt).",
+      "default": "en"
+    },
+    "maxArticlesPerQuery": {
+      "title": "Max Articles per Query",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25
+    }
+  },
+  "required": ["queries"]
+}

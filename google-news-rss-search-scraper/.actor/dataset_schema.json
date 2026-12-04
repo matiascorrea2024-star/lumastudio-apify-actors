@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Google News Overview",
+      "transformation": {
+        "fields": ["query", "title", "publisher", "publishedAt", "googleNewsUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "query": { "label": "Query", "format": "text" },
+          "title": { "label": "Headline", "format": "text" },
+          "publisher": { "label": "Publisher", "format": "text" },
+          "publishedAt": { "label": "Published", "format": "text" },
+          "googleNewsUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

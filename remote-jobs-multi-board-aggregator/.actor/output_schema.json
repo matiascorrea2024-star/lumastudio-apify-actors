@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Remote Jobs Dataset",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "Normalized Remote Job Postings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

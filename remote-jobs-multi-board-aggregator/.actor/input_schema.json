@@ -1,0 +1,28 @@
+{
+  "title": "Remote Jobs Multi-Board Aggregator Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "boards": {
+      "title": "Remote Job Boards",
+      "type": "array",
+      "description": "Boards to aggregate: remoteok, remotive, arbeitnow, himalayas.",
+      "editor": "stringList",
+      "default": ["remoteok", "remotive", "arbeitnow", "himalayas"]
+    },
+    "keywords": {
+      "title": "Optional Keyword Filters (OR match)",
+      "type": "array",
+      "description": "Keep only jobs matching any keyword in title, company, or tags (leave empty for all latest remote jobs).",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxJobsPerBoard": {
+      "title": "Max Jobs per Board",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25
+    }
+  }
+}

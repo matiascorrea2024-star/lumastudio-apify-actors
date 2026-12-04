@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Google News Articles Dataset",
+  "properties": {
+    "articles": {
+      "type": "string",
+      "title": "Extracted Google News Articles",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

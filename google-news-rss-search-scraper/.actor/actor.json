@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "google-news-rss-search-scraper",
+  "title": "Fast Google News Search Scraper (Multi-Country & Time Filter)",
+  "description": "Zero-browser Google News search scraper with time-window filters (1h, 1d, 7d, 30d), country/language targeting, publisher name & domain extraction, ISO timestamps, and clean snippets ($1.50 / 1,000 articles).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

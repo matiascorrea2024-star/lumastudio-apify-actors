@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "remote-jobs-multi-board-aggregator",
+  "title": "Remote Jobs Multi-Board Scraper (RemoteOK, Remotive, Himalayas & Arbeitnow)",
+  "description": "Zero-browser, deduplicated remote jobs API scraper aggregating live postings from RemoteOK, Remotive, Himalayas, and Arbeitnow with keyword filtering, salaries, tags, company logos, and direct apply URLs ($2 / 1,000 jobs).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
