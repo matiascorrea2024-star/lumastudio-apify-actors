@@ -20,6 +20,7 @@
     "maxJobsPerBoard": {
       "title": "Max Jobs per Board",
       "type": "integer",
+      "description": "Maximum number of matching remote job postings to extract from each selected job board (1 to 100).",
       "minimum": 1,
       "maximum": 100,
       "default": 25
