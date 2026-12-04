@@ -14,6 +14,7 @@
       "title": "Time Range Filter",
       "type": "string",
       "description": "Restrict articles to the last 1h, 1d, 7d, 30d, or all.",
+      "editor": "select",
       "enum": ["1h", "1d", "7d", "30d", "all"],
       "default": "7d"
     },
@@ -21,12 +22,14 @@
       "title": "Country Code (ISO-2)",
       "type": "string",
       "description": "Google News edition country (e.g., US, GB, CA, AU, ES, MX, DE, FR).",
+      "editor": "textfield",
       "default": "US"
     },
     "language": {
       "title": "Language Code",
       "type": "string",
       "description": "Google News language code (e.g., en, es, de, fr, pt).",
+      "editor": "textfield",
       "default": "en"
     },
     "maxArticlesPerQuery": {
