@@ -157,10 +157,53 @@ const maxConcurrency = Math.min(10, Math.max(1, Number(input.maxConcurrency) || 
 
 const results = await runPool(urls, maxConcurrency, async (u) => {
   const row = await extractSiteContacts(u, checkContactPage);
-  await Actor.pushData(row);
+  row.next_steps_fix = buildNextStepsFix('website-contact-social-extractor', 0);
+    await Actor.pushData(row);
   if (row.ok) await safeCharge('site-enriched', 1);
   return row;
 });
 
 console.log(`Enriched ${results.length} website(s).`);
 await Actor.exit();
+
+
+function buildNextStepsFix(actorSlug, detectedIssuesCount = 0) {
+  const scopesByActor = {
+    'shopify-gmc-eaa-auditor':
+      'Turnkey Shopify Liquid remediation for EU EAA / WCAG 2.2 AA accessibility, cart keyboard traps, and Google Merchant Center (GMC) JSON-LD schema mismatches.',
+    'og-robots-seo-bulk-auditor':
+      'Technical SEO & AI Search (GEO) patch: structured metadata repair, OpenGraph/JSON-LD synchronization, and robots.txt / crawler directive optimization.',
+    'gdpr-cookie-tracker-auditor':
+      'Pre-consent script blocking, third-party tracker containment, and Google Consent Mode v2 implementation.',
+    'sitemap-broken-links-auditor':
+      'Automated redirect mapping (301), Liquid/CMS broken internal link patching, and XML sitemap regeneration.',
+    'website-contact-social-extractor':
+      'Custom B2B lead-to-audit automation: connect extracted domains directly to automated WCAG, GMC, and SEO diagnostic pipelines via n8n or API.',
+  };
+  const actionRequired =
+    actorSlug === 'website-contact-social-extractor'
+      ? 'pipeline_integration_available'
+      : detectedIssuesCount > 0
+      ? 'remediation_recommended'
+      : 'monitoring_recommended';
+  return {
+    status: actionRequired,
+    detected_issues: detectedIssuesCount,
+    engineering_scope:
+      scopesByActor[actorSlug] ||
+      'Full-stack WCAG 2.2 AA, Technical SEO/GEO, and Shopify Liquid code remediation.',
+    turnkey_priority_sprint: {
+      sla: '24_to_48_hours',
+      white_label_agency_ready: true,
+      payment_rails: 'USD ACH / Corporate Card (Payoneer Invoice)',
+      brief_and_booking_url:
+        'https://matiascorrea2024-star.github.io/lumastudio-seo-tools/shopify-shield.html',
+    },
+    marketplace_escrow_option: {
+      platform: 'Fiverr',
+      tiers_usd: [45, 125, 295],
+      checkout_url:
+        'https://www.fiverr.com/matiascorreaxls/fix-shopify-wcag-and-eu-eaa-accessibility-bugs',
+    },
+  };
+}
