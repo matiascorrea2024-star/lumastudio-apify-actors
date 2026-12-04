@@ -142,7 +142,7 @@ for (const s of sources) {
     else if (s === 'kalshi') results.push(...(await getKalshi(limit, query)));
     else if (s === 'manifold') results.push(...(await getManifold(limit, query)));
   } catch (err) {
-    Actor.log.warning(`Source ${s} failed: ${err.message}`);
+    console.warn(`Source ${s} failed: ${err.message}`);
   }
 }
 
@@ -153,5 +153,5 @@ for (const item of results) {
   } catch (_e) {}
 }
 
-Actor.log.info(`Extracted ${results.length} live prediction markets across ${sources.join(', ')}.`);
+console.log(`Extracted ${results.length} live prediction markets across ${sources.join(', ')}.`);
 await Actor.exit();
