@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Hacker News Items Overview",
+      "transformation": {
+        "fields": ["query", "title", "author", "points", "numComments", "createdAt", "hnUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "query": { "label": "Query", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "author": { "label": "Author", "format": "text" },
+          "points": { "label": "Points", "format": "number" },
+          "numComments": { "label": "Comments", "format": "number" },
+          "createdAt": { "label": "Created", "format": "text" },
+          "hnUrl": { "label": "HN Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

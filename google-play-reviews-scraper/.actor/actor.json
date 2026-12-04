@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "google-play-reviews-scraper",
+  "title": "Google Play Store Reviews & App Metadata Scraper (Multi-Country)",
+  "description": "Fast, zero-browser Android Google Play Store reviews and app metadata scraper across 50+ countries. Extracts ratings, full review text, thumbs-up counts, developer replies, app version, installs, and live Play Store metadata ($2 / 1,000 reviews).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

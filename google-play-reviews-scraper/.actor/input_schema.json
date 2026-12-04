@@ -1,0 +1,59 @@
+{
+  "title": "Google Play Store Reviews Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "appIds": {
+      "title": "Android Package IDs or Play Store URLs",
+      "type": "array",
+      "description": "Android package names (e.g., com.spotify.music) or full play.google.com/store/apps/details?id=... URLs.",
+      "editor": "stringList",
+      "default": ["com.spotify.music"]
+    },
+    "countries": {
+      "title": "Country Codes (ISO-2)",
+      "type": "array",
+      "description": "Two-letter Google Play country codes (e.g., us, gb, ca, au, de, es, fr, br, mx).",
+      "editor": "stringList",
+      "default": ["us"]
+    },
+    "language": {
+      "title": "Language Code",
+      "type": "string",
+      "description": "Two-letter language code for reviews (e.g., en, es, de, fr, pt).",
+      "editor": "textfield",
+      "default": "en"
+    },
+    "maxReviewsPerApp": {
+      "title": "Max Reviews per App & Country",
+      "type": "integer",
+      "description": "Maximum number of newest Android reviews to extract per app/country combination (1 to 500).",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 50
+    },
+    "minRating": {
+      "title": "Minimum Star Rating",
+      "type": "integer",
+      "description": "Keep only reviews with star rating >= this value (1 to 5).",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 1
+    },
+    "maxRating": {
+      "title": "Maximum Star Rating",
+      "type": "integer",
+      "description": "Keep only reviews with star rating <= this value (1 to 5).",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 5
+    },
+    "includeAppMetadata": {
+      "title": "Include App Metadata",
+      "type": "boolean",
+      "description": "Attach live Play Store metadata (appTitle, developer, score, ratings, installs, genre, price) to every review.",
+      "default": true
+    }
+  },
+  "required": ["appIds"]
+}

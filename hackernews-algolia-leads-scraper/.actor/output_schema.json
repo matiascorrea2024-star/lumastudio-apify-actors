@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Hacker News Dataset",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Extracted Hacker News Stories & Leads",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Google Play Reviews Overview",
+      "transformation": {
+        "fields": ["appTitle", "country", "rating", "version", "content", "thumbsUp", "author", "publishedAt"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "appTitle": { "label": "App", "format": "text" },
+          "country": { "label": "Country", "format": "text" },
+          "rating": { "label": "Stars", "format": "number" },
+          "version": { "label": "Version", "format": "text" },
+          "content": { "label": "Review", "format": "text" },
+          "thumbsUp": { "label": "Helpful", "format": "number" },
+          "author": { "label": "Author", "format": "text" },
+          "publishedAt": { "label": "Date", "format": "text" }
+        }
+      }
+    }
+  }
+}

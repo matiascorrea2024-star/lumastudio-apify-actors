@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Google Play Reviews Dataset",
+  "properties": {
+    "reviews": {
+      "type": "string",
+      "title": "Extracted Google Play Reviews",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

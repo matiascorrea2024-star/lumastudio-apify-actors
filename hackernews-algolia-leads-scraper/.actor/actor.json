@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "hackernews-algolia-leads-scraper",
+  "title": "Hacker News Search, Hiring Leads & Show HN Scraper (Algolia API)",
+  "description": "Sub-second Hacker News search & lead extractor powered by official Algolia HN API. Scrapes stories, Show HN launches, comments, and Who-Is-Hiring threads with automatic email & domain extraction ($1.50 / 1,000 items).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
