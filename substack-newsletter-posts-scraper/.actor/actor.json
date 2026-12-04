@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "substack-newsletter-posts-scraper",
+  "title": "Substack Newsletter Posts, Engagement & Archive Scraper",
+  "description": "Fast, zero-browser Substack newsletter archive scraper extracting posts, subtitles, authors, word counts, reactions, comments, free/paid audience tags, podcast audio URLs, and canonical links via public JSON archive with automatic RSS fallback ($2 / 1,000 posts).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

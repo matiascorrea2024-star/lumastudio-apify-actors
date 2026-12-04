@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Substack Newsletter Posts Dataset",
+  "properties": {
+    "posts": {
+      "type": "string",
+      "title": "Extracted Substack Newsletter Posts",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

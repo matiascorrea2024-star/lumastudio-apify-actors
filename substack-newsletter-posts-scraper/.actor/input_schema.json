@@ -1,0 +1,37 @@
+{
+  "title": "Substack Newsletter Posts Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "newsletters": {
+      "title": "Substack Newsletters or Custom Domains",
+      "type": "array",
+      "description": "List of Substack handles (e.g., pragmaticengineer), *.substack.com URLs, or custom Substack domains (e.g., lennysnewsletter.com).",
+      "editor": "stringList",
+      "default": ["pragmaticengineer", "lennysnewsletter.com"]
+    },
+    "keywords": {
+      "title": "Optional Keyword Filters (OR match)",
+      "type": "array",
+      "description": "Keep only posts matching at least one keyword in title or subtitle (leave empty to extract all recent archive posts).",
+      "editor": "stringList",
+      "default": []
+    },
+    "freeOnly": {
+      "title": "Free Posts Only",
+      "type": "boolean",
+      "description": "When enabled, returns only public posts where audience is 'everyone' and skips paid-only editions.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "maxPostsPerNewsletter": {
+      "title": "Max Posts Per Newsletter",
+      "type": "integer",
+      "description": "Maximum number of posts to extract per newsletter (1 to 100).",
+      "editor": "number",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 20
+    }
+  }
+}
