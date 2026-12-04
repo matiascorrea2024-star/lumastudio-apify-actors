@@ -1,0 +1,29 @@
+{
+  "title": "Product Hunt Launches Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "categories": {
+      "title": "Optional Category Slugs",
+      "type": "array",
+      "description": "Optional Product Hunt feed categories (leave empty for the main frontpage launches feed; e.g., tech, ai, developer-tools).",
+      "editor": "stringList",
+      "default": []
+    },
+    "keywords": {
+      "title": "Optional Keyword Filters (OR match)",
+      "type": "array",
+      "description": "Keep only launches matching any keyword in title or tagline (leave empty to extract all latest launches).",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxLaunches": {
+      "title": "Max Launches to Extract",
+      "type": "integer",
+      "description": "Maximum number of unique Product Hunt launches to return (1 to 100).",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 30
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Product Hunt Launches Dataset",
+  "properties": {
+    "launches": {
+      "type": "string",
+      "title": "Extracted Product Hunt Launches",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

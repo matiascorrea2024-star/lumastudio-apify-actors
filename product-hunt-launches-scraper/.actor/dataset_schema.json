@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Product Hunt Launches Overview",
+      "transformation": {
+        "fields": ["title", "tagline", "makerName", "publishedAt", "productHuntUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": { "label": "Product", "format": "text" },
+          "tagline": { "label": "Tagline", "format": "text" },
+          "makerName": { "label": "Maker", "format": "text" },
+          "publishedAt": { "label": "Launched", "format": "text" },
+          "productHuntUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "product-hunt-launches-scraper",
+  "title": "Product Hunt Daily Launches & Maker Feed Scraper",
+  "description": "Fast, zero-browser Product Hunt daily launches scraper extracting product names, taglines, makers, launch URLs, and ISO timestamps with category and keyword filters ($2 / 1,000 launches).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
