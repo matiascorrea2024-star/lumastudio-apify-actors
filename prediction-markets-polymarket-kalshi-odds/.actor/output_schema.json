@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Prediction Markets Live Odds & Arbitrage Dataset",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Extracted Polymarket, Kalshi & Manifold Markets",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
