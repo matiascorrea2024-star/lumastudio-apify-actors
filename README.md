@@ -1,6 +1,9 @@
 # LumaStudio Apify Store Actors (`lumastudio-apify-actors`)
 
-Seventeen ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors built in Node.js 20 (256 MB RAM footprint, AI-agent / Apify MCP & n8n ready).
+Twenty-five ultra-fast, **SSRF-safe, zero-browser** Pay-Per-Event Apify Store Actors built in Node.js 20 (256 MB RAM footprint, AI-agent / Apify MCP & n8n ready).
+
+- **Apify Store Profile:** https://apify.com/lunastudio
+- **StoreDoctor AI Live Scanner & $0-Upfront Sprint ($79 GMC / $250 Full):** https://storedoctor.storedoctor-ai.workers.dev/sprint
 
 ## Actors Included (All Built & Monetized under `lunastudio`)
 

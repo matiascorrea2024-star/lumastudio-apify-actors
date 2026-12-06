@@ -23,10 +23,10 @@ This tool automates technical diagnostics at scale. If your scan surfaces critic
 * **Google Merchant Center (GMC) & AI Search (GEO) Schema:** Resolution of price/availability microdata mismatches, JSON-LD `Product` graph repairs, `robots.txt` / `llms.txt` configuration, and broken sitemap links affecting crawl budget.
 * **GDPR & Consent Mode v2 Alignment:** Pre-consent tracker blocking and tag firing sequence fixes.
 
-### Execution & Billing Options
-1. **Direct Priority Sprint (24-48h SLA | Agency White-Label Available):** View technical scopes and request a direct corporate invoice (USD ACH / Card via Payoneer) at:
-   https://matiascorrea2024-star.github.io/lumastudio-seo-tools/shopify-shield.html
-2. **Marketplace Escrow Checkout (Scoped Tiers: $45 / $125 / $295):** Order directly through our verified Fiverr engineering profile:
-   https://www.fiverr.com/matiascorreaxls/fix-shopify-wcag-and-eu-eaa-accessibility-bugs
+### Execution & Billing Options ($0 Upfront)
+1. **Direct Priority Sprint (24-48h SLA | $79 GMC Schema Rescue / $250 Full Sprint):** Installed on an unpublished duplicate theme first — pay only after validation passes (Payoneer USD ACH / Corporate Card / PayPal):
+   https://storedoctor.storedoctor-ai.workers.dev/sprint
+2. **Self-Serve 4-File StoreDoctor Pack ($29 One-Time):** Run a free live audit at:
+   https://storedoctor.storedoctor-ai.workers.dev/
 
 *For multi-store agency batches or custom n8n/MCP monitoring pipelines, initiate contact via the technical brief link above.*
