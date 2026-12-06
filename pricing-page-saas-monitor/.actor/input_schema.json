@@ -9,7 +9,8 @@
       "description": "List of SaaS, software, or agency pricing page URLs to extract and fingerprint.",
       "editor": "stringList",
       "prefill": [
-        "https://matiascorrea2024-star.github.io/lumastudio-seo-tools/"
+        "https://linear.app/pricing",
+        "https://vercel.com/pricing"
       ]
     },
     "maxConcurrency": {
@@ -18,7 +19,8 @@
       "description": "Concurrent page fetches (1 to 15).",
       "default": 5,
       "minimum": 1,
-      "maximum": 15
+      "maximum": 15,
+      "prefill": 5
     },
     "timeoutMs": {
       "title": "Request timeout (ms)",
@@ -26,7 +28,8 @@
       "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
       "default": 12000,
       "minimum": 3000,
-      "maximum": 30000
+      "maximum": 30000,
+      "prefill": 12000
     }
   },
   "required": [

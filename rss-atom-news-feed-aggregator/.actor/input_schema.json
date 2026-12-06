@@ -32,7 +32,8 @@
       "description": "Set to 0 to include all articles regardless of age; e.g., 24 for last 24 hours.",
       "default": 0,
       "minimum": 0,
-      "maximum": 8760
+      "maximum": 8760,
+      "prefill": 0
     },
     "maxItemsPerFeed": {
       "title": "Max items per feed",
@@ -40,7 +41,8 @@
       "description": "Maximum number of matching articles to emit per feed (1 to 100).",
       "default": 25,
       "minimum": 1,
-      "maximum": 100
+      "maximum": 100,
+      "prefill": 25
     },
     "maxConcurrency": {
       "title": "Max concurrency",
@@ -48,7 +50,8 @@
       "description": "Concurrent feed fetches (1 to 20).",
       "default": 8,
       "minimum": 1,
-      "maximum": 20
+      "maximum": 20,
+      "prefill": 8
     },
     "timeoutMs": {
       "title": "Request timeout (ms)",
@@ -56,7 +59,8 @@
       "description": "Timeout per feed fetch in milliseconds (3000 to 30000).",
       "default": 12000,
       "minimum": 3000,
-      "maximum": 30000
+      "maximum": 30000,
+      "prefill": 12000
     }
   },
   "required": [

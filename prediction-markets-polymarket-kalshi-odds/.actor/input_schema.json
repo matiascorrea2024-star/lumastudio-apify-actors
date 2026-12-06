@@ -7,8 +7,17 @@
       "title": "Exchanges to Scrape",
       "type": "array",
       "description": "Prediction market platforms to query (polymarket, kalshi, manifold).",
-      "default": ["polymarket", "kalshi", "manifold"],
-      "editor": "json"
+      "default": [
+        "polymarket",
+        "kalshi",
+        "manifold"
+      ],
+      "editor": "json",
+      "prefill": [
+        "polymarket",
+        "kalshi",
+        "manifold"
+      ]
     },
     "query": {
       "title": "Keyword Filter (Optional)",
@@ -23,7 +32,8 @@
       "description": "Maximum active markets to extract per exchange (1-100).",
       "default": 25,
       "minimum": 1,
-      "maximum": 100
+      "maximum": 100,
+      "prefill": 25
     }
   }
 }

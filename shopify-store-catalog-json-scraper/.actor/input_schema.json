@@ -18,7 +18,8 @@
       "description": "Maximum number of products to extract per store via pagination (1 to 1000).",
       "default": 100,
       "minimum": 1,
-      "maximum": 1000
+      "maximum": 1000,
+      "prefill": 100
     },
     "maxConcurrency": {
       "title": "Max concurrency",
@@ -26,7 +27,8 @@
       "description": "Concurrent store scrapers (1 to 10).",
       "default": 4,
       "minimum": 1,
-      "maximum": 10
+      "maximum": 10,
+      "prefill": 4
     },
     "timeoutMs": {
       "title": "Request timeout (ms)",
@@ -34,7 +36,8 @@
       "description": "HTTP timeout per page in milliseconds (3000 to 30000).",
       "default": 15000,
       "minimum": 3000,
-      "maximum": 30000
+      "maximum": 30000,
+      "prefill": 15000
     }
   },
   "required": [

@@ -8,21 +8,32 @@
       "type": "array",
       "description": "Android package names (e.g., com.spotify.music) or full play.google.com/store/apps/details?id=... URLs.",
       "editor": "stringList",
-      "default": ["com.spotify.music"]
+      "default": [
+        "com.spotify.music"
+      ],
+      "prefill": [
+        "com.spotify.music"
+      ]
     },
     "countries": {
       "title": "Country Codes (ISO-2)",
       "type": "array",
       "description": "Two-letter Google Play country codes (e.g., us, gb, ca, au, de, es, fr, br, mx).",
       "editor": "stringList",
-      "default": ["us"]
+      "default": [
+        "us"
+      ],
+      "prefill": [
+        "us"
+      ]
     },
     "language": {
       "title": "Language Code",
       "type": "string",
       "description": "Two-letter language code for reviews (e.g., en, es, de, fr, pt).",
       "editor": "textfield",
-      "default": "en"
+      "default": "en",
+      "prefill": "en"
     },
     "maxReviewsPerApp": {
       "title": "Max Reviews per App & Country",
@@ -30,7 +41,8 @@
       "description": "Maximum number of newest Android reviews to extract per app/country combination (1 to 500).",
       "minimum": 1,
       "maximum": 500,
-      "default": 50
+      "default": 50,
+      "prefill": 50
     },
     "minRating": {
       "title": "Minimum Star Rating",
@@ -38,7 +50,8 @@
       "description": "Keep only reviews with star rating >= this value (1 to 5).",
       "minimum": 1,
       "maximum": 5,
-      "default": 1
+      "default": 1,
+      "prefill": 1
     },
     "maxRating": {
       "title": "Maximum Star Rating",
@@ -46,14 +59,18 @@
       "description": "Keep only reviews with star rating <= this value (1 to 5).",
       "minimum": 1,
       "maximum": 5,
-      "default": 5
+      "default": 5,
+      "prefill": 5
     },
     "includeAppMetadata": {
       "title": "Include App Metadata",
       "type": "boolean",
       "description": "Attach live Play Store metadata (appTitle, developer, score, ratings, installs, genre, price) to every review.",
-      "default": true
+      "default": true,
+      "prefill": true
     }
   },
-  "required": ["appIds"]
+  "required": [
+    "appIds"
+  ]
 }

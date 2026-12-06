@@ -16,7 +16,8 @@
       "title": "Generate starter llms.txt draft if missing",
       "type": "boolean",
       "description": "When enabled, outputs a ready-to-use Markdown llms.txt starter draft for sites missing /llms.txt.",
-      "default": true
+      "default": true,
+      "prefill": true
     },
     "maxConcurrency": {
       "title": "Max concurrency",
@@ -24,7 +25,8 @@
       "description": "Concurrent domain audits (1 to 15).",
       "default": 5,
       "minimum": 1,
-      "maximum": 15
+      "maximum": 15,
+      "prefill": 5
     },
     "timeoutMs": {
       "title": "Request timeout (ms)",
@@ -32,7 +34,8 @@
       "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
       "default": 12000,
       "minimum": 3000,
-      "maximum": 30000
+      "maximum": 30000,
+      "prefill": 12000
     }
   },
   "required": [

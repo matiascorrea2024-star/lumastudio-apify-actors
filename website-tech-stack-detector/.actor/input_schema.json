@@ -18,7 +18,8 @@
       "description": "Concurrent domain fetches (1 to 20).",
       "default": 8,
       "minimum": 1,
-      "maximum": 20
+      "maximum": 20,
+      "prefill": 8
     },
     "timeoutMs": {
       "title": "Request timeout (ms)",
@@ -26,7 +27,8 @@
       "description": "Timeout per HTTP request in milliseconds (3000 to 30000).",
       "default": 12000,
       "minimum": 3000,
-      "maximum": 30000
+      "maximum": 30000,
+      "prefill": 12000
     }
   },
   "required": [

@@ -21,7 +21,8 @@
       "description": "Number of parallel HTTP audits to run simultaneously (1 to 10).",
       "default": 5,
       "minimum": 1,
-      "maximum": 10
+      "maximum": 10,
+      "prefill": 5
     }
   },
   "required": [

@@ -8,7 +8,18 @@
       "type": "array",
       "description": "Boards to aggregate: remoteok, remotive, arbeitnow, himalayas.",
       "editor": "stringList",
-      "default": ["remoteok", "remotive", "arbeitnow", "himalayas"]
+      "default": [
+        "remoteok",
+        "remotive",
+        "arbeitnow",
+        "himalayas"
+      ],
+      "prefill": [
+        "remoteok",
+        "remotive",
+        "arbeitnow",
+        "himalayas"
+      ]
     },
     "keywords": {
       "title": "Optional Keyword Filters (OR match)",
@@ -23,7 +34,8 @@
       "description": "Maximum number of matching remote job postings to extract from each selected job board (1 to 100).",
       "minimum": 1,
       "maximum": 100,
-      "default": 25
+      "default": 25,
+      "prefill": 25
     }
   }
 }

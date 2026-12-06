@@ -8,14 +8,26 @@
       "type": "array",
       "description": "Numeric Apple App Store IDs (e.g., 284882215) or full apps.apple.com URLs.",
       "editor": "stringList",
-      "default": ["284882215", "389801252"]
+      "default": [
+        "284882215",
+        "389801252"
+      ],
+      "prefill": [
+        "284882215",
+        "389801252"
+      ]
     },
     "countries": {
       "title": "Country Codes (ISO-2)",
       "type": "array",
       "description": "Two-letter App Store storefront country codes (e.g., us, gb, ca, au, de, es, fr, jp, br, mx).",
       "editor": "stringList",
-      "default": ["us"]
+      "default": [
+        "us"
+      ],
+      "prefill": [
+        "us"
+      ]
     },
     "maxPagesPerCountry": {
       "title": "Max Pages per App & Country (50 reviews/page, max 10)",
@@ -23,7 +35,8 @@
       "description": "Apple public customer reviews feed returns up to 50 reviews per page and up to 10 pages (500 reviews) per country.",
       "minimum": 1,
       "maximum": 10,
-      "default": 2
+      "default": 2,
+      "prefill": 2
     },
     "minRating": {
       "title": "Minimum Star Rating",
@@ -31,7 +44,8 @@
       "description": "Keep only reviews with star rating >= this value (1 to 5).",
       "minimum": 1,
       "maximum": 5,
-      "default": 1
+      "default": 1,
+      "prefill": 1
     },
     "maxRating": {
       "title": "Maximum Star Rating",
@@ -39,14 +53,18 @@
       "description": "Keep only reviews with star rating <= this value (1 to 5).",
       "minimum": 1,
       "maximum": 5,
-      "default": 5
+      "default": 5,
+      "prefill": 5
     },
     "includeAppMetadata": {
       "title": "Include App Metadata (iTunes Lookup)",
       "type": "boolean",
       "description": "Enrich every review row with live appName, bundleId, sellerName, averageUserRating, userRatingCount, price, and primaryGenreName.",
-      "default": true
+      "default": true,
+      "prefill": true
     }
   },
-  "required": ["appIds"]
+  "required": [
+    "appIds"
+  ]
 }

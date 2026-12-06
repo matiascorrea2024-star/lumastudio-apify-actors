@@ -19,7 +19,8 @@
       "title": "Check DNS SPF & DMARC records",
       "type": "boolean",
       "description": "Resolves TXT records on the domain (with RFC-7489 parent-domain fallback) to verify SPF & DMARC email spoofing protection.",
-      "default": true
+      "default": true,
+      "prefill": true
     },
     "maxConcurrency": {
       "title": "Max Concurrency",
@@ -27,7 +28,8 @@
       "description": "Parallel domain audits (1 to 10).",
       "default": 5,
       "minimum": 1,
-      "maximum": 10
+      "maximum": 10,
+      "prefill": 5
     }
   },
   "required": [

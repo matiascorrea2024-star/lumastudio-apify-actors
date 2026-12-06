@@ -18,7 +18,8 @@
       "description": "Number of latest videos from the channel RSS feed to include (up to 15).",
       "default": 10,
       "minimum": 1,
-      "maximum": 15
+      "maximum": 15,
+      "prefill": 10
     },
     "maxConcurrency": {
       "title": "Max concurrency",
@@ -26,7 +27,8 @@
       "description": "Concurrent channel extractions (1 to 12).",
       "default": 5,
       "minimum": 1,
-      "maximum": 12
+      "maximum": 12,
+      "prefill": 5
     },
     "timeoutMs": {
       "title": "Timeout (ms)",
@@ -34,7 +36,8 @@
       "description": "HTTP timeout per request in milliseconds (3000 to 25000).",
       "default": 12000,
       "minimum": 3000,
-      "maximum": 25000
+      "maximum": 25000,
+      "prefill": 12000
     }
   },
   "required": [

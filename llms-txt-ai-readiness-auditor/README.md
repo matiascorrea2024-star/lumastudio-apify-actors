@@ -10,3 +10,18 @@ Ultra-fast, **zero-browser**, SSRF-hardened **Generative Engine Optimization (GE
 
 ## Pay-Per-Event Pricing
 Billed only on completed successful domain audits (`ok: true`, HTTP 2xx/3xx). Failed/blocked/unreachable URLs are never charged.
+
+## Transparent Pricing & Zero-Browser Efficiency
+- **Rate:** $1.50 / 1,000 domains (`$0.0015/domain`) (Pay-Per-Event — zero monthly subscription required).
+- **Footprint:** Lightweight HTTP/JSON architecture running in **256 MB RAM** (minimal platform compute cost).
+
+## Connect to AI Agents (Claude / Cursor / MCP)
+Use directly via the official Apify MCP Server:
+```text
+https://mcp.apify.com/?tools=lunastudio/llms-txt-ai-readiness-auditor
+```
+
+## Sample Output (JSON)
+```json
+{"domain":"stripe.com","hasLlmsTxt":true,"aiCrawlersAllowed":["OAI-SearchBot","ClaudeBot","PerplexityBot"],"score":95}
+```
