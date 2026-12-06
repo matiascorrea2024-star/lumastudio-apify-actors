@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Prediction Markets Overview",
+      "transformation": {
+        "fields": [
+          "source",
+          "title",
+          "yesProb",
+          "noProb",
+          "yesPct",
+          "volume24hUsd",
+          "liquidityUsd",
+          "closeTime",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": { "label": "Exchange", "format": "text" },
+          "title": { "label": "Market Question", "format": "text" },
+          "yesProb": { "label": "YES Prob", "format": "number" },
+          "noProb": { "label": "NO Prob", "format": "number" },
+          "yesPct": { "label": "YES %", "format": "number" },
+          "volume24hUsd": { "label": "24h Vol (USD)", "format": "number" },
+          "liquidityUsd": { "label": "Liquidity (USD)", "format": "number" },
+          "closeTime": { "label": "Close Time", "format": "date" },
+          "url": { "label": "Market URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

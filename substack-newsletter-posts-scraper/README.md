@@ -1,51 +1,42 @@
-# Substack Newsletter Posts, Engagement & Archive Scraper
+# Substack Newsletter Posts & Archive Scraper (Zero-Browser)
 
-Fast, zero-browser Apify Actor for extracting Substack newsletter archives, post metadata, engagement signals (reactions & comments), word counts, free/paid audience tags, podcast audio URLs, and canonical links.
+Fast, **zero-browser Substack archive and newsletter post extractor** using Substack public archive JSON endpoints with automatic RSS XML fallback. Built for B2B content research, RAG knowledge bases, creator intelligence, and trend monitoring without headless Chrome or proxy overhead.
 
-## Why use this Actor?
-- **Ultra-fast JSON Archive API + Automatic RSS Fallback:** Queries Substack's public `/api/v1/archive` endpoint with cursor pagination and falls back automatically to `/feed` RSS when needed. No headless browser required.
-- **Supports Handles & Custom Domains:** Pass simple handles (`pragmaticengineer`), full `*.substack.com` URLs, or custom Substack domains (`lennysnewsletter.com`, `astralcodexten.com`).
-- **Pay-Per-Event Pricing:** Transparent `$0.002` per scraped post (`$2.00 / 1,000 posts`).
+## Why Use This Actor?
+Substack hosts thousands of high-signal industry publications (engineering, AI, SaaS, finance, ecommerce, and macroeconomics), yet scraping them with browsers is slow and resource-heavy. This actor accepts Substack handles (`pragmaticengineer`), subdomains (`lennysnewsletter.substack.com`), or custom domains (`lennysnewsletter.com`), queries the native archive feed first, and gracefully falls back to RSS whenever custom-domain endpoints differ.
 
-## Input Example
+## What It Extracts Per Post
+- **Core Editorial Metadata:** `title`, `subtitle`, `postUrl`, `authorName`, `publishedAt` (ISO-8601 UTC), and `postId`.
+- **Engagement & Paywall Signals:** `audience` (`everyone` vs `only_paid`), `wordCount`, `reactionCount`, `commentCount`, `coverImage`, and `podcastUrl` (when audio is attached).
+- **Built-in Filtering:** Filter by `keywords` (case-insensitive match across title/subtitle), toggle `freeOnly: true` to keep publicly readable posts, and cap volume with `maxPostsPerNewsletter`.
 
-```json
-{
-  "newsletters": [
-    "pragmaticengineer",
-    "lennysnewsletter.com",
-    "astralcodexten"
-  ],
-  "keywords": ["AI", "engineering"],
-  "freeOnly": false,
-  "maxPostsPerNewsletter": 20
-}
+## Common Workflows & Integrations
+- **RAG & LLM Knowledge Pipelines:** Stream fresh essays from top technical or financial newsletters into vector stores, Notion, or Airtable on a daily schedule.
+- **Newsletter & Creator Benchmarking:** Measure publishing cadence, paywall ratio, reaction velocity, and top recurring topics across a niche.
+- **AI Agent Research (MCP / CrewAI):** Connect directly via Apify MCP so research agents can query recent newsletter archives on demand.
+
+## Transparent Pay-Per-Event Pricing
+- **Rate:** **$2.00 / 1,000 posts** (`$0.002` per extracted post — Pay-Per-Event with zero monthly commitment).
+- **Compute Footprint:** Pure HTTP JSON/XML streaming in **256 MB RAM**.
+
+## Connect to AI Agents (MCP)
+```text
+https://mcp.apify.com/?tools=lunastudio/substack-newsletter-posts-scraper
 ```
 
-## Output Sample
-
+## Sample Output (JSON)
 ```json
 {
-  "ok": true,
-  "newsletter": "pragmaticengineer",
-  "source": "archive_json",
-  "postId": "227706038",
-  "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-  "subtitle": "Also: is it the end of the IDE as a mainstream dev tool?",
+  "source": "archive_api",
+  "postId": "154829102",
+  "title": "How Engineering Teams Measure AI Productivity in Production",
+  "subtitle": "Benchmarks and real metrics from 40 software organizations",
   "authorName": "Gergely Orosz",
-  "audience": "only_paid",
-  "wordCount": 4091,
-  "reactionCount": 29,
-  "commentCount": 1,
-  "postUrl": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-  "podcastUrl": null,
-  "coverImage": "https://substackcdn.com/image/...",
-  "publishedAt": "2026-12-03T17:20:57.171Z",
-  "fetchedAt": "2026-12-04T16:50:00.000Z"
+  "audience": "everyone",
+  "wordCount": 3420,
+  "reactionCount": 418,
+  "commentCount": 52,
+  "postUrl": "https://newsletter.pragmaticengineer.com/p/example",
+  "publishedAt": "2026-12-01T14:00:00.000Z"
 }
 ```
-
-## Common Use Cases
-- AI research pipelines, RAG ingestion, and newsletter monitoring agents
-- Content marketing & topic trend analysis across top B2B and tech Substacks
-- Creator & sponsor intelligence using likes, comment counts, cadence, and paid vs. free ratios

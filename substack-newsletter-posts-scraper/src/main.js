@@ -130,7 +130,7 @@ async function fetchRssFallback(target) {
       postUrl,
       podcastUrl: encM && /\.(mp3|m4a|wav)/i.test(encM[1]) ? decodeXml(encM[1]) : null,
       coverImage: encM && !/\.(mp3|m4a|wav)/i.test(encM[1]) ? decodeXml(encM[1]) : null,
-      publishedAt: pubDate ? new Date(pubDate).toISOString() : null,
+      publishedAt: (() => { if (!pubDate) return null; const d = new Date(pubDate); return Number.isNaN(d.getTime()) ? null : d.toISOString(); })(),
     });
   }
   return out;

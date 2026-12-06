@@ -1,12 +1,41 @@
-# SaaS Pricing Page Extractor & Change Monitor
+# SaaS Pricing Page Monitor & Change Fingerprint Extractor
 
-Zero-browser competitive intelligence Actor designed for **n8n, Make, Zapier, and AI agents** tracking SaaS & software competitor pricing.
+Zero-browser **SaaS competitive intelligence and pricing tracker** built for product marketing teams, RevOps analysts, VC researchers, and n8n/Slack alert workflows. Extracts visible plan names, currency amounts, billing intervals, and a deterministic `pricingFingerprint` SHA-256 hash so you can detect competitor price changes automatically.
 
-## What It Extracts
-- **Structured Prices:** currency (`USD`, `EUR`, `GBP`, `CAD`, `AUD`, etc.), numeric amount (excluding `$100M` / `$50B` valuation shorthand), billing cycle (`monthly`, `annual`, `one-time`, `weekly`), and min/max paid prices.
-- **Plan Tiers:** individual card heading, tier prices, free-tier & custom-enterprise flags, and primary CTA label.
-- **Monetization Flags:** `hasFreeTrial`, `hasFreemium`, `hasAnnualDiscount`, `hasEnterpriseTier`, `hasOneTimeOption`.
-- **Change Detection:** deterministic 16-char SHA-256 `pricingFingerprint` — compare against yesterday's run to trigger instant Slack/email alerts whenever a competitor changes pricing.
+## Why Use This Actor?
+Manually checking competitor pricing pages every week is tedious and error-prone, while full headless-browser screenshot monitors are expensive and noisy whenever minor marketing banners change. This actor parses server-rendered pricing HTML directly in **256 MB RAM**, normalizes detected price points (`$0`, `$10`, `$20`, `/mo`, `/yr`), extracts tier labels, and computes a stable `pricingFingerprint` specifically designed for automated diffing.
 
-## Pay-Per-Event Pricing
-Billed only on completed successful page extractions (`ok: true`, HTTP 2xx/3xx). Failed/blocked URLs are never charged.
+## What It Extracts Per Pricing URL
+- **Normalized Price Points:** All detected currency values (`USD`, `EUR`, `GBP`) paired with billing cadence indicators (`monthly`, `annual`, `seat`, `one-time`, `custom`).
+- **Tier & Feature Signals:** Plan headings (`Free`, `Starter`, `Pro`, `Team`, `Enterprise`), free-trial indicators, and enterprise contact-sales flags.
+- **Deterministic `pricingFingerprint`:** A compact hash of extracted prices and plan structure so n8n, Zapier, Make, or GitHub Actions can trigger instant Slack/email alerts only when real pricing changes occur.
+- **HTTP Metadata:** Final canonical URL, HTTP status code, page title, and UTC timestamp (`checkedAt`).
+
+## Common Workflows & Integrations
+- **Daily Competitor Alerting (n8n / Slack / Airtable):** Schedule daily runs against 10–100 competitor `/pricing` URLs and compare `pricingFingerprint` against your previous snapshot.
+- **SaaS Market Benchmarking:** Track packaging shifts (seat-based vs usage-based pricing, free-tier removals, annual discounts) across an entire vertical.
+- **AI Research Agents (MCP):** Let Claude, Cursor, or LangChain inspect live competitor pricing tables without launching a browser.
+
+## Transparent Pay-Per-Event Pricing
+- **Rate:** **$2.00 / 1,000 pricing pages** (`$0.002` per successfully audited URL — no monthly subscription).
+- **Compute Footprint:** Lightweight HTTP/HTML parser running in **256 MB RAM**.
+
+## Connect to AI Agents (MCP)
+```text
+https://mcp.apify.com/?tools=lunastudio/pricing-page-saas-monitor
+```
+
+## Sample Output (JSON)
+```json
+{
+  "ok": true,
+  "url": "https://linear.app/pricing",
+  "httpStatus": 200,
+  "pageTitle": "Pricing – Linear",
+  "detectedPrices": ["$0", "$10", "$16"],
+  "hasFreeTier": true,
+  "hasEnterpriseTier": true,
+  "pricingFingerprint": "9c4e7a2b1d80f6c3",
+  "checkedAt": "2026-12-06T06:00:00.000Z"
+}
+```
