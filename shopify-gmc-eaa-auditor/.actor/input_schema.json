@@ -12,7 +12,8 @@
         "https://lumagoods.store/"
       ],
       "prefill": [
-        "https://lumagoods.store/"
+        "https://www.allbirds.com/products/mens-tree-runners",
+        "https://www.gymshark.com"
       ]
     },
     "maxConcurrency": {

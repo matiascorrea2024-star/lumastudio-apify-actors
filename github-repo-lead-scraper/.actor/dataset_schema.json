@@ -7,43 +7,50 @@
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted full name value returned by the actor."
       },
       "stars": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted stars value returned by the actor."
       },
       "forks": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted forks value returned by the actor."
       },
       "language": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted language value returned by the actor."
       },
       "homepage": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted homepage value returned by the actor."
       },
       "ownerEmail": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted owner email value returned by the actor."
       },
       "ownerTwitter": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted owner twitter value returned by the actor."
       }
     }
   },

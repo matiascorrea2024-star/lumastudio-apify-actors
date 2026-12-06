@@ -4,22 +4,28 @@
     "type": "object",
     "properties": {
       "url": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted url value returned by the actor."
       },
       "httpStatus": {
-        "type": "integer"
+        "type": "integer",
+        "description": "Extracted http status value returned by the actor."
       },
       "techCount": {
-        "type": "integer"
+        "type": "integer",
+        "description": "Extracted tech count value returned by the actor."
       },
       "technologies": {
-        "type": "array"
+        "type": "array",
+        "description": "Extracted technologies value returned by the actor."
       },
       "byCategory": {
-        "type": "object"
+        "type": "object",
+        "description": "Extracted by category value returned by the actor."
       },
       "serverHeader": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted server header value returned by the actor."
       }
     }
   },

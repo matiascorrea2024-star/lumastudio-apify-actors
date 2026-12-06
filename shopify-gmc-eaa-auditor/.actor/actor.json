@@ -12,5 +12,10 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "categories": [
+    "ECOMMERCE",
+    "SEO_TOOLS",
+    "DEVELOPER_TOOLS"
+  ]
 }

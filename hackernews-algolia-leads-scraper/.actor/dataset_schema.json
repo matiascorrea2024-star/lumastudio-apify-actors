@@ -1,22 +1,105 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Query: Extracted query value returned by the actor."
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Title: Extracted title value returned by the actor."
+      },
+      "author": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Author: Extracted author value returned by the actor."
+      },
+      "points": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Points: Extracted points value returned by the actor."
+      },
+      "numComments": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Comments: Extracted num comments value returned by the actor."
+      },
+      "createdAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Created: Extracted created at value returned by the actor."
+      },
+      "hnUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "HN Link: Extracted hn url value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "Hacker News Items Overview",
       "transformation": {
-        "fields": ["query", "title", "author", "points", "numComments", "createdAt", "hnUrl"]
+        "fields": [
+          "query",
+          "title",
+          "author",
+          "points",
+          "numComments",
+          "createdAt",
+          "hnUrl"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "query": { "label": "Query", "format": "text" },
-          "title": { "label": "Title", "format": "text" },
-          "author": { "label": "Author", "format": "text" },
-          "points": { "label": "Points", "format": "number" },
-          "numComments": { "label": "Comments", "format": "number" },
-          "createdAt": { "label": "Created", "format": "text" },
-          "hnUrl": { "label": "HN Link", "format": "link" }
+          "query": {
+            "label": "Query",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "author": {
+            "label": "Author",
+            "format": "text"
+          },
+          "points": {
+            "label": "Points",
+            "format": "number"
+          },
+          "numComments": {
+            "label": "Comments",
+            "format": "number"
+          },
+          "createdAt": {
+            "label": "Created",
+            "format": "text"
+          },
+          "hnUrl": {
+            "label": "HN Link",
+            "format": "link"
+          }
         }
       }
     }

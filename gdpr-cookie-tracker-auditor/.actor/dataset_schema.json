@@ -1,6 +1,56 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "URL: Extracted url value returned by the actor."
+      },
+      "httpStatus": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "HTTP: Extracted http status value returned by the actor."
+      },
+      "riskLevel": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Risk: Extracted risk level value returned by the actor."
+      },
+      "cmpDetected": {
+        "type": [
+          "array",
+          "string",
+          "null"
+        ],
+        "description": "CMP: Extracted cmp detected value returned by the actor."
+      },
+      "trackersDetected": {
+        "type": [
+          "array",
+          "string",
+          "null"
+        ],
+        "description": "Trackers: Extracted trackers detected value returned by the actor."
+      },
+      "findings": {
+        "type": [
+          "array",
+          "string",
+          "null"
+        ],
+        "description": "Findings: Extracted findings value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "GDPR Risk Overview",

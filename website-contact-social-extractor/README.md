@@ -29,3 +29,27 @@ This tool automates technical diagnostics at scale. If your scan surfaces critic
    https://storedoctor.storedoctor-ai.workers.dev/
 
 *For multi-store agency batches or custom n8n/MCP monitoring pipelines, initiate contact via the technical brief link above.*
+
+## Use With AI Agents (Apify MCP Server)
+
+Connect this Actor directly to Claude Desktop, Cursor, Cline, Windsurf, or any MCP-compatible agent using Apify's hosted MCP endpoint:
+
+```text
+https://mcp.apify.com/?tools=lunastudio/website-contact-social-extractor
+```
+
+Example MCP client config:
+```json
+{
+  "mcpServers": {
+    "apify-website-contact-social-extractor": {
+      "url": "https://mcp.apify.com/?tools=lunastudio/website-contact-social-extractor"
+    }
+  }
+}
+```
+
+## Related LumaStudio Tools & Zero-Upfront Fixes
+- **Free Live StoreDoctor Audit & 48h Shopify Fix Sprint ($0 upfront):** https://storedoctor.storedoctor-ai.workers.dev/sprint
+- **Zero-Dependency Local MCP Suite (8 Free Tools):** https://github.com/matiascorrea2024-star/lumastudio-mcp-suite
+- **All 25 LumaStudio Cloud Actors:** https://apify.com/lunastudio

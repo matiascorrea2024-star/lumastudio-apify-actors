@@ -1,24 +1,129 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "newsletter": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Newsletter: Extracted newsletter value returned by the actor."
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Title: Extracted title value returned by the actor."
+      },
+      "authorName": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Author: Extracted author name value returned by the actor."
+      },
+      "audience": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Audience: Extracted audience value returned by the actor."
+      },
+      "wordCount": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Words: Extracted word count value returned by the actor."
+      },
+      "reactionCount": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Likes: Extracted reaction count value returned by the actor."
+      },
+      "commentCount": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Comments: Extracted comment count value returned by the actor."
+      },
+      "publishedAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Published: Extracted published at value returned by the actor."
+      },
+      "postUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Post URL: Extracted post url value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "Substack Posts Overview",
       "transformation": {
-        "fields": ["newsletter", "title", "authorName", "audience", "wordCount", "reactionCount", "commentCount", "publishedAt", "postUrl"]
+        "fields": [
+          "newsletter",
+          "title",
+          "authorName",
+          "audience",
+          "wordCount",
+          "reactionCount",
+          "commentCount",
+          "publishedAt",
+          "postUrl"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "newsletter": { "label": "Newsletter", "format": "text" },
-          "title": { "label": "Title", "format": "text" },
-          "authorName": { "label": "Author", "format": "text" },
-          "audience": { "label": "Audience", "format": "text" },
-          "wordCount": { "label": "Words", "format": "number" },
-          "reactionCount": { "label": "Likes", "format": "number" },
-          "commentCount": { "label": "Comments", "format": "number" },
-          "publishedAt": { "label": "Published", "format": "text" },
-          "postUrl": { "label": "Post URL", "format": "link" }
+          "newsletter": {
+            "label": "Newsletter",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "authorName": {
+            "label": "Author",
+            "format": "text"
+          },
+          "audience": {
+            "label": "Audience",
+            "format": "text"
+          },
+          "wordCount": {
+            "label": "Words",
+            "format": "number"
+          },
+          "reactionCount": {
+            "label": "Likes",
+            "format": "number"
+          },
+          "commentCount": {
+            "label": "Comments",
+            "format": "number"
+          },
+          "publishedAt": {
+            "label": "Published",
+            "format": "text"
+          },
+          "postUrl": {
+            "label": "Post URL",
+            "format": "link"
+          }
         }
       }
     }

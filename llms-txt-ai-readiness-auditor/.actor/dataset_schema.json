@@ -4,25 +4,32 @@
     "type": "object",
     "properties": {
       "url": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted url value returned by the actor."
       },
       "geoScore": {
-        "type": "integer"
+        "type": "integer",
+        "description": "Extracted geo score value returned by the actor."
       },
       "grade": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted grade value returned by the actor."
       },
       "hasLlmsTxt": {
-        "type": "boolean"
+        "type": "boolean",
+        "description": "Extracted has llms txt value returned by the actor."
       },
       "hasLlmsFullTxt": {
-        "type": "boolean"
+        "type": "boolean",
+        "description": "Extracted has llms full txt value returned by the actor."
       },
       "searchBotsAllowedCount": {
-        "type": "integer"
+        "type": "integer",
+        "description": "Extracted search bots allowed count value returned by the actor."
       },
       "gaps": {
-        "type": "array"
+        "type": "array",
+        "description": "Extracted gaps value returned by the actor."
       }
     }
   },

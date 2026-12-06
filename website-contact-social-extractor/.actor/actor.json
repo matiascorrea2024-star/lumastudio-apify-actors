@@ -12,5 +12,9 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "categories": [
+    "LEAD_GENERATION",
+    "BUSINESS"
+  ]
 }

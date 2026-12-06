@@ -4,25 +4,32 @@
     "type": "object",
     "properties": {
       "url": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted url value returned by the actor."
       },
       "platform": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted platform value returned by the actor."
       },
       "name": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted name value returned by the actor."
       },
       "price": {
-        "type": "number"
+        "type": "number",
+        "description": "Extracted price value returned by the actor."
       },
       "currency": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted currency value returned by the actor."
       },
       "availability": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted availability value returned by the actor."
       },
       "hasProductJsonLd": {
-        "type": "boolean"
+        "type": "boolean",
+        "description": "Extracted has product json ld value returned by the actor."
       }
     }
   },

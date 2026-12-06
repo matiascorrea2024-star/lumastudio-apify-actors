@@ -7,43 +7,50 @@
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted domain value returned by the actor."
       },
       "registrar": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted registrar value returned by the actor."
       },
       "domainAgeDays": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted domain age days value returned by the actor."
       },
       "daysUntilDomainExpiry": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted days until domain expiry value returned by the actor."
       },
       "sslValid": {
         "type": [
           "boolean",
           "null"
-        ]
+        ],
+        "description": "Extracted ssl valid value returned by the actor."
       },
       "sslDaysRemaining": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted ssl days remaining value returned by the actor."
       },
       "sslIssuer": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted ssl issuer value returned by the actor."
       }
     }
   },

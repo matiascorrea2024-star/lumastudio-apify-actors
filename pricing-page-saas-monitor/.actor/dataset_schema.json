@@ -4,25 +4,32 @@
     "type": "object",
     "properties": {
       "url": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted url value returned by the actor."
       },
       "pricingFingerprint": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted pricing fingerprint value returned by the actor."
       },
       "minPaidPrice": {
-        "type": "number"
+        "type": "number",
+        "description": "Extracted min paid price value returned by the actor."
       },
       "maxPaidPrice": {
-        "type": "number"
+        "type": "number",
+        "description": "Extracted max paid price value returned by the actor."
       },
       "currencies": {
-        "type": "array"
+        "type": "array",
+        "description": "Extracted currencies value returned by the actor."
       },
       "hasFreeTrial": {
-        "type": "boolean"
+        "type": "boolean",
+        "description": "Extracted has free trial value returned by the actor."
       },
       "hasAnnualDiscount": {
-        "type": "boolean"
+        "type": "boolean",
+        "description": "Extracted has annual discount value returned by the actor."
       }
     }
   },

@@ -14,3 +14,27 @@ Ultra-fast, zero-browser iOS App Store review & metadata extractor powered by Ap
 If your team needs this data synced automatically into Airtable, Supabase, Slack, or a CRM (with zero-duplicate Upserts and scheduled reconciliation), book a fixed-price **24–48h Custom Automation Sprint** (PayPal / Card / Payoneer USD ACH) or test our free idempotent n8n generator:
 - **Free n8n Webhook + Deduplication JSON Generator:** https://matiascorrea2024-star.github.io/lumastudio-seo-tools/n8n-webhook-dedup-generator.html
 - **Fixed-Price 24–48h Automation & Shopify Shield Sprint:** https://matiascorrea2024-star.github.io/lumastudio-seo-tools/shopify-shield.html
+
+## Use With AI Agents (Apify MCP Server)
+
+Connect this Actor directly to Claude Desktop, Cursor, Cline, Windsurf, or any MCP-compatible agent using Apify's hosted MCP endpoint:
+
+```text
+https://mcp.apify.com/?tools=lunastudio/apple-app-store-reviews-scraper
+```
+
+Example MCP client config:
+```json
+{
+  "mcpServers": {
+    "apify-apple-app-store-reviews-scraper": {
+      "url": "https://mcp.apify.com/?tools=lunastudio/apple-app-store-reviews-scraper"
+    }
+  }
+}
+```
+
+## Related LumaStudio Tools & Zero-Upfront Fixes
+- **Free Live StoreDoctor Audit & 48h Shopify Fix Sprint ($0 upfront):** https://storedoctor.storedoctor-ai.workers.dev/sprint
+- **Zero-Dependency Local MCP Suite (8 Free Tools):** https://github.com/matiascorrea2024-star/lumastudio-mcp-suite
+- **All 25 LumaStudio Cloud Actors:** https://apify.com/lunastudio

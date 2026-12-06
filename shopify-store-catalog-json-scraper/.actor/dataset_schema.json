@@ -7,43 +7,50 @@
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted store origin value returned by the actor."
       },
       "title": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted title value returned by the actor."
       },
       "price": {
         "type": [
           "number",
           "null"
-        ]
+        ],
+        "description": "Extracted price value returned by the actor."
       },
       "compareAtPrice": {
         "type": [
           "number",
           "null"
-        ]
+        ],
+        "description": "Extracted compare at price value returned by the actor."
       },
       "inStock": {
         "type": [
           "boolean",
           "null"
-        ]
+        ],
+        "description": "Extracted in stock value returned by the actor."
       },
       "vendor": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted vendor value returned by the actor."
       },
       "url": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted url value returned by the actor."
       }
     }
   },

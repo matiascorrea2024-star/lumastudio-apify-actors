@@ -7,43 +7,50 @@
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted company value returned by the actor."
       },
       "ats": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted ats value returned by the actor."
       },
       "title": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted title value returned by the actor."
       },
       "department": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted department value returned by the actor."
       },
       "location": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted location value returned by the actor."
       },
       "isRemote": {
         "type": [
           "boolean",
           "null"
-        ]
+        ],
+        "description": "Extracted is remote value returned by the actor."
       },
       "applyUrl": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted apply url value returned by the actor."
       }
     }
   },

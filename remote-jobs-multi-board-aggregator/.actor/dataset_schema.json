@@ -1,23 +1,117 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Board: Extracted source value returned by the actor."
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Role: Extracted title value returned by the actor."
+      },
+      "company": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Company: Extracted company value returned by the actor."
+      },
+      "location": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Location: Extracted location value returned by the actor."
+      },
+      "salaryMin": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Min Salary: Extracted salary min value returned by the actor."
+      },
+      "salaryMax": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Max Salary: Extracted salary max value returned by the actor."
+      },
+      "publishedAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Published: Extracted published at value returned by the actor."
+      },
+      "applyUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Apply: Extracted apply url value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "Remote Jobs Overview",
       "transformation": {
-        "fields": ["source", "title", "company", "location", "salaryMin", "salaryMax", "publishedAt", "applyUrl"]
+        "fields": [
+          "source",
+          "title",
+          "company",
+          "location",
+          "salaryMin",
+          "salaryMax",
+          "publishedAt",
+          "applyUrl"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "source": { "label": "Board", "format": "text" },
-          "title": { "label": "Role", "format": "text" },
-          "company": { "label": "Company", "format": "text" },
-          "location": { "label": "Location", "format": "text" },
-          "salaryMin": { "label": "Min Salary", "format": "number" },
-          "salaryMax": { "label": "Max Salary", "format": "number" },
-          "publishedAt": { "label": "Published", "format": "text" },
-          "applyUrl": { "label": "Apply", "format": "link" }
+          "source": {
+            "label": "Board",
+            "format": "text"
+          },
+          "title": {
+            "label": "Role",
+            "format": "text"
+          },
+          "company": {
+            "label": "Company",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "salaryMin": {
+            "label": "Min Salary",
+            "format": "number"
+          },
+          "salaryMax": {
+            "label": "Max Salary",
+            "format": "number"
+          },
+          "publishedAt": {
+            "label": "Published",
+            "format": "text"
+          },
+          "applyUrl": {
+            "label": "Apply",
+            "format": "link"
+          }
         }
       }
     }

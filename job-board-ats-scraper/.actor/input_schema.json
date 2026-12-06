@@ -9,6 +9,8 @@
       "description": "List of Greenhouse, Lever, or Ashby URLs or shorthands like greenhouse:stripe, lever:palantir, ashby:linear.",
       "editor": "stringList",
       "prefill": [
+        "greenhouse:stripe",
+        "lever:palantir",
         "ashby:linear"
       ]
     },
@@ -33,7 +35,7 @@
       "default": 100,
       "minimum": 1,
       "maximum": 500,
-      "prefill": 100
+      "prefill": 25
     },
     "maxConcurrency": {
       "title": "Max concurrency",

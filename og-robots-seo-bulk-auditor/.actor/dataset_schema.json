@@ -1,6 +1,47 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "URL: Extracted url value returned by the actor."
+      },
+      "httpStatus": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "HTTP: Extracted http status value returned by the actor."
+      },
+      "seoScore": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "SEO Score: Extracted seo score value returned by the actor."
+      },
+      "canonicalStatus": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Canonical: Extracted canonical status value returned by the actor."
+      },
+      "noindex": {
+        "type": "boolean",
+        "description": "Noindex: Extracted noindex value returned by the actor."
+      },
+      "issues": {
+        "type": "boolean",
+        "description": "Issues: Extracted issues value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "SEO Audit Overview",

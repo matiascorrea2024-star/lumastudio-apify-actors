@@ -22,3 +22,28 @@ https://mcp.apify.com/?tools=lunastudio/shopify-store-catalog-json-scraper
 ```json
 {"store":"allbirds.com","title":"Tree Runner","price":"98.00","available":true,"sku":"TR-10"}
 ```
+
+
+## What This Actor Extracts
+`lunastudio/shopify-store-catalog-json-scraper` runs 100% browserless over lightweight HTTP/JSON endpoints (zero Chromium RAM overhead, fast cold starts, and low compute usage). Every completed record is validated and pushed to the Apify Dataset with structured JSON fields ready for n8n, Make.com, LangChain, CrewAI, or direct CSV/JSON export.
+
+### Typical Use Cases
+- **Automated monitoring & lead intelligence:** schedule recurring runs via Apify Schedules or webhooks into Postgres, Airtable, or Google Sheets.
+- **AI agent tool-calling & RAG pipelines:** invoke directly from Claude, Cursor, or Cline via Apify MCP with typed dataset output.
+- **Bulk QA & compliance auditing:** audit dozens or hundreds of URLs in parallel while paying only for successful results.
+
+### Sample Output Record
+```json
+{
+  "storeOrigin": "<storeOrigin>",
+  "title": "<title>",
+  "price": "<price>",
+  "compareAtPrice": "<compareAtPrice>",
+  "inStock": "<inStock>",
+  "vendor": "<vendor>",
+  "url": "<url>"
+}
+```
+
+### Pay-Per-Event Pricing Transparency
+You are billed **only for successfully extracted items**—failed URLs, timeouts, and empty runs are never charged per-item events.

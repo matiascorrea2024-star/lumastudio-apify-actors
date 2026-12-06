@@ -12,5 +12,9 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "categories": [
+    "DEVELOPER_TOOLS",
+    "AUTOMATION"
+  ]
 }

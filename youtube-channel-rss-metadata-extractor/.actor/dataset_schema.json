@@ -7,37 +7,43 @@
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted channel name value returned by the actor."
       },
       "channelId": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted channel id value returned by the actor."
       },
       "recentVideoCount": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted recent video count value returned by the actor."
       },
       "avgRecentViews": {
         "type": [
           "integer",
           "null"
-        ]
+        ],
+        "description": "Extracted avg recent views value returned by the actor."
       },
       "latestPublishedAt": {
         "type": [
           "string",
           "null"
-        ]
+        ],
+        "description": "Extracted latest published at value returned by the actor."
       },
       "contactEmailsFound": {
         "type": [
           "array",
           "null"
-        ]
+        ],
+        "description": "Extracted contact emails found value returned by the actor."
       }
     }
   },

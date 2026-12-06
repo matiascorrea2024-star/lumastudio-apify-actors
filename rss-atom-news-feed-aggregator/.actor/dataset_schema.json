@@ -4,22 +4,28 @@
     "type": "object",
     "properties": {
       "feedTitle": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted feed title value returned by the actor."
       },
       "title": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted title value returned by the actor."
       },
       "link": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted link value returned by the actor."
       },
       "publishedAt": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted published at value returned by the actor."
       },
       "author": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted author value returned by the actor."
       },
       "summary": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted summary value returned by the actor."
       }
     }
   },

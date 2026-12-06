@@ -1,20 +1,81 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Product: Extracted title value returned by the actor."
+      },
+      "tagline": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Tagline: Extracted tagline value returned by the actor."
+      },
+      "makerName": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Maker: Extracted maker name value returned by the actor."
+      },
+      "publishedAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Launched: Extracted published at value returned by the actor."
+      },
+      "productHuntUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "URL: Extracted product hunt url value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "Product Hunt Launches Overview",
       "transformation": {
-        "fields": ["title", "tagline", "makerName", "publishedAt", "productHuntUrl"]
+        "fields": [
+          "title",
+          "tagline",
+          "makerName",
+          "publishedAt",
+          "productHuntUrl"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "title": { "label": "Product", "format": "text" },
-          "tagline": { "label": "Tagline", "format": "text" },
-          "makerName": { "label": "Maker", "format": "text" },
-          "publishedAt": { "label": "Launched", "format": "text" },
-          "productHuntUrl": { "label": "URL", "format": "link" }
+          "title": {
+            "label": "Product",
+            "format": "text"
+          },
+          "tagline": {
+            "label": "Tagline",
+            "format": "text"
+          },
+          "makerName": {
+            "label": "Maker",
+            "format": "text"
+          },
+          "publishedAt": {
+            "label": "Launched",
+            "format": "text"
+          },
+          "productHuntUrl": {
+            "label": "URL",
+            "format": "link"
+          }
         }
       }
     }

@@ -1,20 +1,81 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Query: Extracted query value returned by the actor."
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Headline: Extracted title value returned by the actor."
+      },
+      "publisher": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Publisher: Extracted publisher value returned by the actor."
+      },
+      "publishedAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Published: Extracted published at value returned by the actor."
+      },
+      "googleNewsUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "URL: Extracted google news url value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "Google News Overview",
       "transformation": {
-        "fields": ["query", "title", "publisher", "publishedAt", "googleNewsUrl"]
+        "fields": [
+          "query",
+          "title",
+          "publisher",
+          "publishedAt",
+          "googleNewsUrl"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "query": { "label": "Query", "format": "text" },
-          "title": { "label": "Headline", "format": "text" },
-          "publisher": { "label": "Publisher", "format": "text" },
-          "publishedAt": { "label": "Published", "format": "text" },
-          "googleNewsUrl": { "label": "URL", "format": "link" }
+          "query": {
+            "label": "Query",
+            "format": "text"
+          },
+          "title": {
+            "label": "Headline",
+            "format": "text"
+          },
+          "publisher": {
+            "label": "Publisher",
+            "format": "text"
+          },
+          "publishedAt": {
+            "label": "Published",
+            "format": "text"
+          },
+          "googleNewsUrl": {
+            "label": "URL",
+            "format": "link"
+          }
         }
       }
     }

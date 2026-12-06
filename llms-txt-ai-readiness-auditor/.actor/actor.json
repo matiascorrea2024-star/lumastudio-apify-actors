@@ -9,5 +9,10 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "categories": [
+    "AI",
+    "SEO_TOOLS",
+    "DEVELOPER_TOOLS"
+  ]
 }

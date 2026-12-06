@@ -1,23 +1,117 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "appName": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "App: Extracted app name value returned by the actor."
+      },
+      "country": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Country: Extracted country value returned by the actor."
+      },
+      "rating": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Stars: Extracted rating value returned by the actor."
+      },
+      "version": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Version: Extracted version value returned by the actor."
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Title: Extracted title value returned by the actor."
+      },
+      "content": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Review: Extracted content value returned by the actor."
+      },
+      "author": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Author: Extracted author value returned by the actor."
+      },
+      "updatedAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Updated: Extracted updated at value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "App Store Reviews Overview",
       "transformation": {
-        "fields": ["appName", "country", "rating", "version", "title", "content", "author", "updatedAt"]
+        "fields": [
+          "appName",
+          "country",
+          "rating",
+          "version",
+          "title",
+          "content",
+          "author",
+          "updatedAt"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "appName": { "label": "App", "format": "text" },
-          "country": { "label": "Country", "format": "text" },
-          "rating": { "label": "Stars", "format": "number" },
-          "version": { "label": "Version", "format": "text" },
-          "title": { "label": "Title", "format": "text" },
-          "content": { "label": "Review", "format": "text" },
-          "author": { "label": "Author", "format": "text" },
-          "updatedAt": { "label": "Updated", "format": "text" }
+          "appName": {
+            "label": "App",
+            "format": "text"
+          },
+          "country": {
+            "label": "Country",
+            "format": "text"
+          },
+          "rating": {
+            "label": "Stars",
+            "format": "number"
+          },
+          "version": {
+            "label": "Version",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "content": {
+            "label": "Review",
+            "format": "text"
+          },
+          "author": {
+            "label": "Author",
+            "format": "text"
+          },
+          "updatedAt": {
+            "label": "Updated",
+            "format": "text"
+          }
         }
       }
     }

@@ -4,22 +4,28 @@
     "type": "object",
     "properties": {
       "domain": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted domain value returned by the actor."
       },
       "deliverabilityScore": {
-        "type": "integer"
+        "type": "integer",
+        "description": "Extracted deliverability score value returned by the actor."
       },
       "grade": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted grade value returned by the actor."
       },
       "mailProvider": {
-        "type": "string"
+        "type": "string",
+        "description": "Extracted mail provider value returned by the actor."
       },
       "mxCount": {
-        "type": "integer"
+        "type": "integer",
+        "description": "Extracted mx count value returned by the actor."
       },
       "gaps": {
-        "type": "array"
+        "type": "array",
+        "description": "Extracted gaps value returned by the actor."
       }
     }
   },

@@ -1,6 +1,44 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "URL: Extracted url value returned by the actor."
+      },
+      "httpStatus": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "HTTP: Extracted http status value returned by the actor."
+      },
+      "isShopify": {
+        "type": "boolean",
+        "description": "Shopify: Extracted is shopify value returned by the actor."
+      },
+      "overallScore": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Score: Extracted overall score value returned by the actor."
+      },
+      "issuesCount": {
+        "type": "boolean",
+        "description": "Issues: Extracted issues count value returned by the actor."
+      },
+      "issues": {
+        "type": "boolean",
+        "description": "Findings: Extracted issues value returned by the actor."
+      }
+    }
+  },
   "views": {
     "overview": {
       "title": "Store Audit Overview",
