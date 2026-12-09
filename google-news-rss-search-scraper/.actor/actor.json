@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "google-news-rss-search-scraper",
   "title": "Google News Scraper - Search, Topics & Monitoring",
-  "description": "Scrape Google News articles by keyword, topic or section in any country and language. Up to 5,000 articles per query with deep date search, time filters, publisher & domain, ISO dates, related coverage and only-new monitoring. $1.50 per 1,000 articles, no start fee.",
+  "description": "Scrape Google News articles by keyword, topic or section in any country and language. Up to 5,000 articles per query with deep date search, time filters, publisher & domain, ISO dates, related coverage and only-new monitoring. $1.50 per 1,000 articles, no monthly rent.",
   "version": "1.1",
   "input": "./input_schema.json",
   "output": "./output_schema.json",

@@ -2,7 +2,7 @@
 
 Scrape **Google News** articles by keyword, topic or section, in any country and language. Get the headline, publisher, domain, ISO publish date, snippet, Google News link and the other outlets covering the same story, as clean JSON, CSV or Excel.
 
-- **$1.50 per 1,000 articles.** No start fee and no monthly rent. Empty searches cost nothing.
+- **$1.50 per 1,000 articles.** A tiny $0.00005 start fee per run and no monthly rent. Empty searches cost almost nothing.
 - **Up to 5,000 articles per query.** Google News feeds stop at about 100 results. This scraper splits the date range day by day to go well past that limit.
 - **Monitoring mode.** Turn on `onlyNew` and schedule the actor. Each run returns, and bills, only articles you have not seen before.
 - **Fast and light.** Plain HTTP, no browser, 256 MB of memory. Usually no proxy is needed.
@@ -85,7 +85,7 @@ The example values are illustrative. Export the dataset as JSON, CSV, Excel, XML
 
 ## Pricing
 
-Pay per event: **$0.0015 per article** ($1.50 per 1,000 articles). There is no charge to start a run and nothing to pay for searches that find no articles. You can cap your spend with the maximum charge setting of a run, and the actor stops cleanly at that limit.
+Pay per event: **$0.0015 per article** ($1.50 per 1,000 articles). Starting a run costs only $0.00005, and searches that find no articles cost nothing more. You can cap your spend with the maximum charge setting of a run, and the actor stops cleanly at that limit.
 
 | Articles | Cost |
 |---|---|

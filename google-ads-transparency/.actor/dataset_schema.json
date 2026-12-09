@@ -1,0 +1,313 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "ads": {
+      "title": "Ads",
+      "transformation": {
+        "fields": [
+          "creativeId",
+          "advertiserName",
+          "advertiserId",
+          "advertiserCountry",
+          "domain",
+          "format",
+          "firstShown",
+          "lastShown",
+          "shownForDays",
+          "imageUrl",
+          "previewUrl",
+          "youtubeUrl",
+          "googleCustomerId",
+          "adUrl",
+          "region"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "creativeId": {
+            "label": "Creative ID",
+            "format": "text"
+          },
+          "advertiserName": {
+            "label": "Advertiser",
+            "format": "text"
+          },
+          "advertiserId": {
+            "label": "Advertiser ID",
+            "format": "text"
+          },
+          "advertiserCountry": {
+            "label": "Country",
+            "format": "text"
+          },
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "format": {
+            "label": "Format",
+            "format": "text"
+          },
+          "firstShown": {
+            "label": "First shown",
+            "format": "date"
+          },
+          "lastShown": {
+            "label": "Last shown",
+            "format": "date"
+          },
+          "shownForDays": {
+            "label": "Days active",
+            "format": "number"
+          },
+          "imageUrl": {
+            "label": "Image",
+            "format": "image"
+          },
+          "previewUrl": {
+            "label": "Preview",
+            "format": "link"
+          },
+          "youtubeUrl": {
+            "label": "YouTube",
+            "format": "link"
+          },
+          "googleCustomerId": {
+            "label": "Google customer ID",
+            "format": "text"
+          },
+          "adUrl": {
+            "label": "Ad URL",
+            "format": "link"
+          },
+          "region": {
+            "label": "Region",
+            "format": "text"
+          }
+        }
+      }
+    },
+    "adText": {
+      "title": "Ad text",
+      "transformation": {
+        "fields": [
+          "creativeId",
+          "advertiserName",
+          "domain",
+          "format",
+          "adTextKind",
+          "adHeadline",
+          "adHeadlineDynamic",
+          "adDescription",
+          "adDisplayUrl",
+          "adBusinessName",
+          "firstShown",
+          "lastShown",
+          "adUrl",
+          "region"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "creativeId": {
+            "label": "Creative ID",
+            "format": "text"
+          },
+          "advertiserName": {
+            "label": "Advertiser",
+            "format": "text"
+          },
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "format": {
+            "label": "Format",
+            "format": "text"
+          },
+          "adTextKind": {
+            "label": "Text kind",
+            "format": "text"
+          },
+          "adHeadline": {
+            "label": "Headline",
+            "format": "text"
+          },
+          "adHeadlineDynamic": {
+            "label": "Dynamic headline",
+            "format": "boolean"
+          },
+          "adDescription": {
+            "label": "Description",
+            "format": "text"
+          },
+          "adDisplayUrl": {
+            "label": "Display URL",
+            "format": "text"
+          },
+          "adBusinessName": {
+            "label": "Business",
+            "format": "text"
+          },
+          "firstShown": {
+            "label": "First shown",
+            "format": "date"
+          },
+          "lastShown": {
+            "label": "Last shown",
+            "format": "date"
+          },
+          "adUrl": {
+            "label": "Ad URL",
+            "format": "link"
+          },
+          "region": {
+            "label": "Region",
+            "format": "text"
+          }
+        }
+      }
+    },
+    "advertisers": {
+      "title": "Advertisers",
+      "transformation": {
+        "fields": [
+          "advertiserId",
+          "name",
+          "countryCode",
+          "legalName",
+          "approxAdCountLow",
+          "approxAdCountHigh",
+          "matchedQuery",
+          "matchedVia",
+          "matchedDomain",
+          "region",
+          "advertiserUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "advertiserId": {
+            "label": "Advertiser ID",
+            "format": "text"
+          },
+          "name": {
+            "label": "Advertiser",
+            "format": "text"
+          },
+          "countryCode": {
+            "label": "Country",
+            "format": "text"
+          },
+          "legalName": {
+            "label": "Legal name",
+            "format": "text"
+          },
+          "approxAdCountLow": {
+            "label": "Ads (min)",
+            "format": "number"
+          },
+          "approxAdCountHigh": {
+            "label": "Ads (max)",
+            "format": "number"
+          },
+          "matchedQuery": {
+            "label": "Query",
+            "format": "text"
+          },
+          "matchedVia": {
+            "label": "Matched via",
+            "format": "text"
+          },
+          "matchedDomain": {
+            "label": "Matched domain",
+            "format": "text"
+          },
+          "region": {
+            "label": "Region",
+            "format": "text"
+          },
+          "advertiserUrl": {
+            "label": "Advertiser page",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "euImpressions": {
+      "title": "EU impressions (DSA)",
+      "transformation": {
+        "fields": [
+          "creativeId",
+          "advertiserName",
+          "advertiserLegalName",
+          "domain",
+          "format",
+          "impressionsMin",
+          "impressionsMax",
+          "platforms",
+          "firstShownOnOrBefore",
+          "lastShown",
+          "adUrl",
+          "region"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "creativeId": {
+            "label": "Creative ID",
+            "format": "text"
+          },
+          "advertiserName": {
+            "label": "Advertiser",
+            "format": "text"
+          },
+          "advertiserLegalName": {
+            "label": "Legal name",
+            "format": "text"
+          },
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "format": {
+            "label": "Format",
+            "format": "text"
+          },
+          "impressionsMin": {
+            "label": "Impressions (min)",
+            "format": "number"
+          },
+          "impressionsMax": {
+            "label": "Impressions (max)",
+            "format": "number"
+          },
+          "platforms": {
+            "label": "Platforms",
+            "format": "array"
+          },
+          "firstShownOnOrBefore": {
+            "label": "First shown (on or before)",
+            "format": "date"
+          },
+          "lastShown": {
+            "label": "Last shown",
+            "format": "date"
+          },
+          "adUrl": {
+            "label": "Ad URL",
+            "format": "link"
+          },
+          "region": {
+            "label": "Region",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

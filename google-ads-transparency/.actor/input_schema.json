@@ -1,0 +1,204 @@
+{
+  "title": "Google Ads Transparency Center Scraper",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Brand names or domains",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Brands (e.g. Nike) or websites (e.g. hellofresh.com). A brand is matched to its top advertisers on the Transparency Center; a website returns every ad that points to that site.",
+      "prefill": [
+        "nike.com"
+      ],
+      "example": [
+        "Nike",
+        "hellofresh.com"
+      ]
+    },
+    "domains": {
+      "title": "Domains (exact)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Websites to look up exactly as written, without the brand-name matching step. Example: shopify.com"
+    },
+    "advertiserIds": {
+      "title": "Advertiser IDs",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Transparency Center advertiser IDs (they start with AR). Example: AR16735076323512287233",
+      "example": [
+        "AR16735076323512287233"
+      ]
+    },
+    "startUrls": {
+      "title": "Transparency Center URLs",
+      "type": "array",
+      "editor": "requestListSources",
+      "description": "Paste adstransparency.google.com links: an advertiser page, a single creative page or a domain search page."
+    },
+    "resultType": {
+      "title": "What to return",
+      "type": "string",
+      "editor": "select",
+      "description": "Ad creatives (one row per ad) or advertiser summaries (one row per advertiser, a quick 'is this brand advertising?' check).",
+      "enum": [
+        "ads",
+        "advertisers"
+      ],
+      "enumTitles": [
+        "Ad creatives",
+        "Advertiser summaries (ad-check)"
+      ],
+      "default": "ads"
+    },
+    "region": {
+      "title": "Region",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Two-letter country code (US, GB, DE, BR...), an English country name, or ANYWHERE for all regions.",
+      "default": "US"
+    },
+    "platforms": {
+      "title": "Platforms",
+      "type": "array",
+      "editor": "select",
+      "description": "Limit ads to these Google surfaces. Leave empty for all. Google only records the platform for ads shown from 4 September 2023 on.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "SEARCH",
+          "YOUTUBE",
+          "SHOPPING",
+          "MAPS",
+          "PLAY"
+        ],
+        "enumTitles": [
+          "Google Search",
+          "YouTube",
+          "Google Shopping",
+          "Google Maps",
+          "Google Play"
+        ]
+      },
+      "default": []
+    },
+    "adFormat": {
+      "title": "Ad format",
+      "type": "string",
+      "editor": "select",
+      "description": "Only return ads of this format.",
+      "enum": [
+        "ALL",
+        "TEXT",
+        "IMAGE",
+        "VIDEO"
+      ],
+      "enumTitles": [
+        "All formats",
+        "Text",
+        "Image",
+        "Video"
+      ],
+      "default": "ALL"
+    },
+    "startDate": {
+      "title": "Shown after",
+      "type": "string",
+      "editor": "datepicker",
+      "description": "Only ads shown on or after this date. The Transparency Center keeps about 12 months of date filtering, so older dates are moved up to that limit."
+    },
+    "endDate": {
+      "title": "Shown before",
+      "type": "string",
+      "editor": "datepicker",
+      "description": "Only ads shown on or before this date."
+    },
+    "maxAdsPerSearch": {
+      "title": "Max ads per search",
+      "type": "integer",
+      "description": "Upper limit of ads collected for each brand, domain, advertiser or URL.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 50000
+    },
+    "maxAdvertisersPerQuery": {
+      "title": "Max advertisers per brand name",
+      "type": "integer",
+      "description": "How many matching advertisers to include when a query is a brand name (for example Nike has separate advertiser accounts per country).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "includeDetails": {
+      "title": "Include ad details",
+      "type": "boolean",
+      "description": "Adds variations, per-country first/last shown dates, impressions ranges (EU), platforms and audience targeting. One extra request per ad, billed as an ad-detail event.",
+      "default": false
+    },
+    "detailConcurrency": {
+      "title": "Detail concurrency",
+      "type": "integer",
+      "description": "Parallel detail requests. Lower it if you see rate limiting.",
+      "default": 6,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "includeAdText": {
+      "title": "Extract text-ad copy",
+      "type": "boolean",
+      "description": "For text ads, extract headline, description, business name and display URL. Billed only when text is found.",
+      "default": false
+    },
+    "resolveVideoIds": {
+      "title": "Resolve YouTube video IDs (free)",
+      "type": "boolean",
+      "description": "For video ads, add the YouTube video ID, watch URL and thumbnail. Not billed.",
+      "default": true
+    },
+    "onlyNewAds": {
+      "title": "Only new ads (monitoring)",
+      "type": "boolean",
+      "description": "Return only ads not returned by earlier runs with the same search. The first run saves what it sees; later runs (for example on a schedule) output only new creatives.",
+      "default": false
+    },
+    "monitorStoreName": {
+      "title": "Monitoring store name",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Named key-value store that remembers seen ads between runs.",
+      "default": "ads-transparency-monitor"
+    },
+    "includeRawData": {
+      "title": "Include raw data",
+      "type": "boolean",
+      "description": "Attach the original Transparency Center response to each row (for debugging).",
+      "default": false
+    },
+    "proxyConfiguration": {
+      "title": "Proxy configuration",
+      "type": "object",
+      "editor": "proxy",
+      "description": "Residential proxies are recommended; Google rate-limits datacenter IPs quickly.",
+      "default": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": [
+          "RESIDENTIAL"
+        ]
+      },
+      "prefill": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": [
+          "RESIDENTIAL"
+        ]
+      }
+    },
+    "urlsFromFile": {
+      "title": "Bulk list (one per line)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Paste many brands, domains, advertiser IDs or Transparency Center URLs, one per line.",
+      "prefill": ""
+    }
+  }
+}

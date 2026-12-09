@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Google Ads Transparency results",
+  "properties": {
+    "ads": {
+      "type": "string",
+      "title": "Ads and advertisers (dataset items)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

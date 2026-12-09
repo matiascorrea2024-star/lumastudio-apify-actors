@@ -1,0 +1,15 @@
+{
+  "name": "google-ads-transparency-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/offline.mjs && node test/e2e.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "got-scraping": "^4.0.0"
+  }
+}
