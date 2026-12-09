@@ -1,55 +1,139 @@
-# Fast Google News Search Scraper (Multi-Country & Time Filter)
+# Google News Scraper – Search, Topics & Monitoring
 
-Zero-browser, sub-second Google News search & media monitoring Actor powered by Google News RSS (`news.google.com/rss/search`).
+Scrape **Google News** articles by keyword, topic or section, in any country and language. Get the headline, publisher, domain, ISO publish date, snippet, Google News link and the other outlets covering the same story, as clean JSON, CSV or Excel.
 
-## Why Use This Actor?
-- **Lowest Cost in Category ($1.50 / 1,000 articles):** Pay-Per-Event billing (`article-scraped` @ `$0.0015`) — empty queries are never billed.
-- **Zero Proxies, Zero Browser Overhead:** Runs in `256 MB` RAM with built-in time filters (`1h`, `1d`, `7d`, `30d`, `all`) and multi-country / multi-language editions.
-- **AI Research, PR & Trading Ready:** Extracts clean headline, publisher name, publisher homepage URL, ISO-8601 `publishedAt`, Google News article link, and stripped text snippet for n8n, LangChain, PR monitoring, and market sentiment agents.
+- **$1.50 per 1,000 articles.** No start fee and no monthly rent. Empty searches cost nothing.
+- **Up to 5,000 articles per query.** Google News feeds stop at about 100 results. This scraper splits the date range day by day to go well past that limit.
+- **Monitoring mode.** Turn on `onlyNew` and schedule the actor. Each run returns, and bills, only articles you have not seen before.
+- **Fast and light.** Plain HTTP, no browser, 256 MB of memory. Usually no proxy is needed.
+- **Any edition.** US, UK, Germany, France, Spain, Argentina, Mexico, Brazil, India, Japan and more, with automatic fallback when an edition returns nothing.
 
+## What you can do with it
 
-## What This Actor Extracts
-`lunastudio/google-news-rss-search-scraper` runs 100% browserless over lightweight HTTP/JSON endpoints (zero Chromium RAM overhead, fast cold starts, and low compute usage). Every completed record is validated and pushed to the Apify Dataset with structured JSON fields ready for n8n, Make.com, LangChain, CrewAI, or direct CSV/JSON export.
+- **Media monitoring and PR:** track mentions of your brand, competitors or executives every hour.
+- **Market and trading signals:** feed headlines about tickers, sectors or commodities into sentiment models.
+- **AI agents and RAG:** give an LLM fresh news context through the Apify API or the Apify MCP server.
+- **Research and journalism:** build datasets of coverage for a topic over weeks or months.
+- **SEO and content:** see which publishers rank in Google News for your keywords.
 
-### Typical Use Cases
-- **Automated monitoring & lead intelligence:** schedule recurring runs via Apify Schedules or webhooks into Postgres, Airtable, or Google Sheets.
-- **AI agent tool-calling & RAG pipelines:** invoke directly from Claude, Cursor, or Cline via Apify MCP with typed dataset output.
-- **Bulk QA & compliance auditing:** audit dozens or hundreds of URLs in parallel while paying only for successful results.
+## Input
 
-### Sample Output Record
+Every field is optional. Without any input the actor searches "artificial intelligence" for the last 7 days.
+
+| Field | Type | Description |
+|---|---|---|
+| `queries` | array | Keywords to search. Google operators work: `"exact phrase"`, `OR`, `-exclude`, `site:reuters.com`, `intitle:`. |
+| `topics` | array | Sections: `TOP`, `WORLD`, `NATION`, `BUSINESS`, `TECHNOLOGY`, `ENTERTAINMENT`, `SPORTS`, `SCIENCE`, `HEALTH`, or a Google News topic URL or ID. |
+| `maxItems` | integer | Maximum articles per query or topic, from 1 to 5,000. Default 25. |
+| `timeframe` | string | `1h`, `1d`, `7d`, `30d`, `1y` or `all`. Default `7d`. |
+| `dateFrom` / `dateTo` | string | Absolute range, `YYYY-MM-DD`. Overrides `timeframe`. |
+| `region_language` | string | Edition as `COUNTRY:language`, for example `GB:en`, `DE:de`, `AR:es`, `BR:pt`. Default `US:en`. |
+| `onlyNew` | boolean | Return only articles not returned by previous runs. |
+| `splitByDay` | boolean | Deep search past the 100-article feed limit. Default on. |
+| `includeRelatedArticles` | boolean | Add other outlets covering the same story. Default on. |
+| `maxConcurrency` | integer | Queries processed in parallel, from 1 to 5. Default 2. |
+
+### Example input
+
 ```json
 {
-  "query": "<query>",
-  "title": "<title>",
-  "publisher": "<publisher>",
-  "publishedAt": "<publishedAt>",
-  "googleNewsUrl": "<googleNewsUrl>"
+  "queries": ["nvidia earnings", "\"electric vehicles\" -tesla"],
+  "topics": ["BUSINESS"],
+  "maxItems": 300,
+  "timeframe": "30d",
+  "region_language": "US:en",
+  "onlyNew": false
 }
 ```
 
-### Pay-Per-Event Pricing Transparency
-You are billed **only for successfully extracted items**—failed URLs, timeouts, and empty runs are never charged per-item events.
+## Output
 
-## Use With AI Agents (Apify MCP Server)
+One record per article:
 
-Connect this Actor directly to Claude Desktop, Cursor, Cline, Windsurf, or any MCP-compatible agent using Apify's hosted MCP endpoint:
-
-```text
-https://mcp.apify.com/?tools=lunastudio/google-news-rss-search-scraper
-```
-
-Example MCP client config:
 ```json
 {
-  "mcpServers": {
-    "apify-google-news-rss-search-scraper": {
-      "url": "https://mcp.apify.com/?tools=lunastudio/google-news-rss-search-scraper"
-    }
-  }
+  "ok": true,
+  "query": "nvidia earnings",
+  "topic": null,
+  "position": 1,
+  "title": "Nvidia beats revenue estimates as data center sales surge",
+  "fullTitle": "Nvidia beats revenue estimates as data center sales surge - Reuters",
+  "source": "Reuters",
+  "sourceUrl": "https://www.reuters.com",
+  "domain": "reuters.com",
+  "publisher": "Reuters",
+  "publisherUrl": "https://www.reuters.com",
+  "publishedAt": "2026-11-19T21:42:00.000Z",
+  "pubDate": "Thu, 19 Nov 2026 21:42:00 GMT",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMi...",
+  "link": "https://news.google.com/rss/articles/CBMi...",
+  "guid": "CBMi...",
+  "snippet": "Nvidia beats revenue estimates as data center sales surge Reuters",
+  "description": "Nvidia beats revenue estimates as data center sales surge Reuters",
+  "relatedArticles": [
+    { "title": "Nvidia results top forecasts", "source": "CNBC", "url": "https://news.google.com/rss/articles/CBMi..." }
+  ],
+  "country": "US",
+  "language": "en",
+  "edition": "US:en",
+  "timeRange": "30d",
+  "fetchedAt": "2026-12-08T12:00:00.000Z"
 }
 ```
 
-## Related LumaStudio Tools & Zero-Upfront Fixes
-- **Free Live StoreDoctor Audit & 48h Shopify Fix Sprint ($0 upfront):** https://storedoctor.storedoctor-ai.workers.dev/sprint
-- **Zero-Dependency Local MCP Suite (8 Free Tools):** https://github.com/matiascorrea2024-star/lumastudio-mcp-suite
-- **All 25 LumaStudio Cloud Actors:** https://apify.com/lunastudio
+The example values are illustrative. Export the dataset as JSON, CSV, Excel, XML or RSS, or read it through the Apify API.
+
+## Pricing
+
+Pay per event: **$0.0015 per article** ($1.50 per 1,000 articles). There is no charge to start a run and nothing to pay for searches that find no articles. You can cap your spend with the maximum charge setting of a run, and the actor stops cleanly at that limit.
+
+| Articles | Cost |
+|---|---|
+| 1,000 | $1.50 |
+| 10,000 | $15.00 |
+| 100,000 | $150.00 |
+
+## Coming from another Google News scraper?
+
+You can usually keep your existing input as it is. These common field names are accepted:
+
+| Your field | Works as |
+|---|---|
+| `query`, `keywords`, `searchTerms` | `queries` |
+| `topic` | `topics` |
+| `maxArticles`, `maxArticlesPerQuery`, `maxResults` | `maxItems` |
+| `language: "US:en"`, `regionLanguage`, `edition` | `region_language` |
+| `country` + `language` (for example `"DE"` + `"de"`) | `region_language` |
+| `timeframe` values `1h`, `24h`, `1d`, `7d`, `1w`, `1m`, `30d`, `1y` | `timeframe` |
+| `openEndedDateRange`, `timeRange`, `period` | `timeframe` |
+| `dateFrom` / `dateTo`, `startDate` / `endDate` | date range |
+| `onlyNewArticles` | `onlyNew` |
+| `proxyConfiguration` | accepted, usually not needed |
+
+The output keeps the usual field names: `title`, `source`, `publisher`, `link`, `publishedAt`, `pubDate` and `description`. It adds `domain`, `publisherUrl`, `relatedArticles`, `position`, `edition` and `fetchedAt`.
+
+## FAQ
+
+**Why do other scrapers return only about 100 articles?**
+A Google News feed holds about 100 items per query. With `splitByDay` on, this actor runs the same query for each day, or each week for long ranges, and removes duplicates. A busy keyword over a month can return thousands of articles.
+
+**Do I get the original publisher URL?**
+You get the publisher homepage (`sourceUrl`, `domain`) and the Google News article link, which redirects to the original article when opened in a browser.
+
+**How do I monitor news on a schedule?**
+Set `onlyNew` to true and create an Apify Schedule, for example every hour. Each run returns only fresh articles. Connect a webhook, Make, Zapier or n8n to send them to Slack, email, a sheet or a database.
+
+**Can I search in other languages?**
+Yes. Set `region_language`, for example `FR:fr`, `JP:ja` or `MX:es`. If an edition returns nothing, the actor retries with a close fallback.
+
+**Can I use Google search operators?**
+Yes: `"exact phrase"`, `OR`, `-word`, `site:`, `intitle:`, and `when:`, `after:` or `before:` written in the query itself.
+
+**Is it legal?**
+The actor reads public Google News RSS feeds and collects no personal data. You are responsible for how you use the results.
+
+## Support
+
+Open an issue in the Issues tab. Bugs are usually fixed within 24 hours.
+
+*Independent tool, not affiliated with Google. Google News is a trademark of Google LLC.*

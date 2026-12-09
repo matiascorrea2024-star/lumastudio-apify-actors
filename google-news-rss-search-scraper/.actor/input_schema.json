@@ -1,64 +1,121 @@
 {
-  "title": "Google News Search Scraper Input",
+  "title": "Google News Scraper input",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
     "queries": {
-      "title": "Search Queries",
+      "title": "Search queries",
       "type": "array",
-      "description": "Keywords, brands, tickers, or Boolean search phrases to monitor in Google News.",
       "editor": "stringList",
-      "default": [
-        "artificial intelligence",
-        "shopify"
-      ],
+      "sectionCaption": "What to scrape",
+      "description": "Keywords or phrases to search on Google News. Google search operators work (\"exact phrase\", OR, -exclude, site:reuters.com, intitle:).",
       "prefill": [
-        "artificial intelligence",
-        "shopify"
+        "artificial intelligence"
       ]
     },
-    "timeRange": {
-      "title": "Time Range Filter",
+    "topics": {
+      "title": "Topics / sections",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Optional. Headline sections: TOP, WORLD, NATION, BUSINESS, TECHNOLOGY, ENTERTAINMENT, SPORTS, SCIENCE, HEALTH. You can also paste a Google News topic URL or topic ID."
+    },
+    "keywords": {
+      "title": "Keywords (alias of Search queries)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Same as Search queries. Kept so existing integrations work without changes."
+    },
+    "query": {
+      "title": "Single query (alias)",
       "type": "string",
-      "description": "Restrict articles to the last 1h, 1d, 7d, 30d, or all.",
+      "editor": "textfield",
+      "description": "Same as Search queries, for a single keyword."
+    },
+    "maxItems": {
+      "title": "Max articles per query / topic",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5000,
+      "description": "Google News returns ~100 articles per feed. Above 90, the actor automatically splits the time range into daily windows to collect up to 5,000 articles per query. Default 25.",
+      "prefill": 25
+    },
+    "timeframe": {
+      "title": "Time range",
+      "type": "string",
       "editor": "select",
+      "sectionCaption": "Time & location",
       "enum": [
         "1h",
         "1d",
         "7d",
         "30d",
+        "1y",
         "all"
       ],
-      "default": "7d",
-      "prefill": "7d"
+      "enumTitles": [
+        "Last hour",
+        "Last 24 hours",
+        "Last 7 days",
+        "Last 30 days",
+        "Last year",
+        "Any time"
+      ],
+      "description": "Relative window. Also accepts 24h, 2w, 6m, 12m. Ignored if a date range is set. Default: last 7 days."
     },
-    "country": {
-      "title": "Country Code (ISO-2)",
+    "dateFrom": {
+      "title": "From date",
       "type": "string",
-      "description": "Google News edition country (e.g., US, GB, CA, AU, ES, MX, DE, FR).",
-      "editor": "textfield",
-      "default": "US",
-      "prefill": "US"
+      "editor": "datepicker",
+      "description": "Optional absolute start date (YYYY-MM-DD) or relative ('7 days')."
     },
-    "language": {
-      "title": "Language Code",
+    "dateTo": {
+      "title": "To date",
       "type": "string",
-      "description": "Google News language code (e.g., en, es, de, fr, pt).",
-      "editor": "textfield",
-      "default": "en",
-      "prefill": "en"
+      "editor": "datepicker",
+      "description": "Optional end date (YYYY-MM-DD). Defaults to today."
     },
-    "maxArticlesPerQuery": {
-      "title": "Max Articles per Query",
+    "region_language": {
+      "title": "Edition (COUNTRY:language)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Google News edition, e.g. US:en, GB:en, DE:de, FR:fr, ES:es, AR:es, MX:es, BR:pt, IN:en, JP:ja. Falls back automatically if an edition returns no results. Default US:en. You can also use 'language' (e.g. 'US:en') or 'country' + 'language' (e.g. 'DE' + 'de').",
+      "prefill": "US:en"
+    },
+    "onlyNew": {
+      "title": "Only new articles (monitoring mode)",
+      "type": "boolean",
+      "sectionCaption": "Monitoring & advanced",
+      "description": "Skip articles already returned in previous runs (per query and edition). Ideal for scheduled runs: you only pay for fresh articles."
+    },
+    "splitByDay": {
+      "title": "Deep search (split by day)",
+      "type": "boolean",
+      "default": true,
+      "description": "When a query has more than ~90 results and you ask for more, search day by day to go beyond the 100-article feed limit."
+    },
+    "includeRelatedArticles": {
+      "title": "Include related coverage",
+      "type": "boolean",
+      "default": true,
+      "description": "Add the other outlets covering the same story (title, source, link) to each article."
+    },
+    "maxConcurrency": {
+      "title": "Parallel queries",
       "type": "integer",
-      "description": "Maximum number of Google News articles to extract per search query (1 to 100).",
       "minimum": 1,
-      "maximum": 100,
-      "default": 25,
-      "prefill": 25
+      "maximum": 5,
+      "default": 2,
+      "description": "How many queries/topics to process at the same time."
+    },
+    "proxyConfiguration": {
+      "title": "Proxy",
+      "type": "object",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      },
+      "description": "Usually not needed. Enable only if you run very large jobs."
     }
   },
-  "required": [
-    "queries"
-  ]
+  "required": []
 }
