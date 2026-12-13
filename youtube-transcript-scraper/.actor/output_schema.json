@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "YouTube transcripts",
+  "properties": {
+    "transcripts": {
+      "type": "string",
+      "title": "Transcripts",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

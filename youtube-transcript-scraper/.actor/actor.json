@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "youtube-transcript-scraper",
+  "title": "YouTube Transcript Scraper",
+  "description": "Extract YouTube transcripts and subtitles from videos, channels and playlists in 100+ languages. Timestamps, full text, SRT/VTT, auto-translation and video metadata. Drop-in input (videoUrl, targetLanguage). $6 per 1,000 transcripts, no monthly rent.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "categories": [
+    "VIDEOS",
+    "AI",
+    "AUTOMATION"
+  ]
+}

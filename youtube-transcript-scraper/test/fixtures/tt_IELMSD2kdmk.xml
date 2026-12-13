@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" ?><timedtext format="3">
+<head>
+<ws id="0"/>
+<ws id="1" mh="2" ju="0" sd="3"/>
+<wp id="0"/>
+<wp id="1" ap="6" ah="20" av="100" rc="2" cc="40"/>
+</head>
+<body>
+<w t="0" id="1" wp="1" ws="1"/>
+<p t="320" d="4080" w="1"><s ac="0">Apache</s><s t="520" ac="0"> spark</s><s t="1080" ac="0"> an</s><s t="1240" ac="0"> open-</s><s t="1560" ac="0"> Source</s><s t="1880" ac="0"> data</s></p>
+<p t="2470" d="1930" w="1" a="1">
+</p>
+<p t="2480" d="3839" w="1"><s ac="0">analytics</s><s t="520" ac="0"> engine</s><s t="1040" ac="0"> that</s><s t="1159" ac="0"> can</s><s t="1439" ac="0"> process</s></p>
+<p t="4390" d="1929" w="1" a="1">
+</p>
+<p t="4400" d="3800" w="1"><s ac="0">massive</s><s t="320" ac="0"> streams</s><s t="680" ac="0"> of</s><s t="879" ac="0"> data</s><s t="1280" ac="0"> from</s><s t="1479" ac="0"> multiple</s></p>
+<p t="6309" d="1891" w="1" a="1">
+</p>
+<p t="6319" d="4841" w="1"><s ac="0">sources</s><s t="641" ac="0"> like</s><s t="801" ac="0"> an</s><s t="960" ac="0"> octopus</s><s t="1440" ac="0"> juggling</s></p>
+<p t="8190" d="2970" w="1" a="1">
+</p>
+<p t="8200" d="5720" w="1"><s ac="0">chainsaws</s><s t="760" ac="0"> it</s><s t="880" ac="0"> was</s><s t="1000" ac="0"> created</s><s t="1280" ac="0"> in</s><s t="1680" ac="0"> 2009</s><s t="2359" ac="0"> by</s><s t="2519" ac="0"> mate</s></p>
+<p t="11150" d="2770" w="1" a="1">
+</p>
+<p t="11160" d="4399" w="1"><s ac="0">zaharia</s><s t="680" ac="0"> at</s><s t="800" ac="0"> UC</s><s t="1160" ac="0"> Berkeley&#39;s</s><s t="1720" ac="0"> amp</s><s t="2080" ac="0"> lab</s><s t="2479" ac="0"> around</s></p>
+<p t="13910" d="1649" w="1" a="1">
+</p>
+<p t="13920" d="3480" w="1"><s ac="0">this</s><s t="240" ac="0"> time</s><s t="599" ac="0"> the</s><s t="719" ac="0"> amount</s><s t="959" ac="0"> of</s><s t="1160" ac="0"> data</s><s t="1400" ac="0"> being</s></p>
+<p t="15549" d="1851" w="1" a="1">
+</p>
+<p t="15559" d="3880" w="1"><s ac="0">collected</s><s t="361" ac="0"> on</s><s t="521" ac="0"> the</s><s t="640" ac="0"> internet</s><s t="1121" ac="0"> was</s><s t="1321" ac="0"> exploding</s></p>
+<p t="17390" d="2049" w="1" a="1">
+</p>
+<p t="17400" d="3760" w="1"><s ac="0">from</s><s t="240" ac="0"> megabytes</s><s t="760" ac="0"> to</s><s t="920" ac="0"> pedabytes</s><s t="1280" ac="0"> making</s><s t="1840" ac="0"> it</s></p>
+<p t="19429" d="1731" w="1" a="1">
+</p>
+<p t="19439" d="3361" w="1"><s ac="0">impossible</s><s t="561" ac="0"> to</s><s t="801" ac="0"> analyze</s><s t="1201" ac="0"> on</s><s t="1321" ac="0"> a</s><s t="1441" ac="0"> single</s></p>
+<p t="21150" d="1650" w="1" a="1">
+</p>
+<p t="21160" d="3600" w="1"><s ac="0">machine</s><s t="560" ac="0"> but</s><s t="680" ac="0"> there</s><s t="760" ac="0"> was</s><s t="920" ac="0"> already</s><s t="1119" ac="0"> a</s><s t="1240" ac="0"> clever</s></p>
+<p t="22790" d="1970" w="1" a="1">
+</p>
+<p t="22800" d="4120" w="1"><s ac="0">programming</s><s t="440" ac="0"> model</s><s t="760" ac="0"> called</s><s t="1000" ac="0"> map</s><s t="1280" ac="0"> reduce</s><s t="1840" ac="0"> you</s></p>
+<p t="24750" d="2170" w="1" a="1">
+</p>
+<p t="24760" d="4200" w="1"><s ac="0">map</s><s t="279" ac="0"> data</s><s t="519" ac="0"> into</s><s t="759" ac="0"> key</s><s t="1000" ac="0"> value</s><s t="1279" ac="0"> pairs</s><s t="1800" ac="0"> Shuffle</s></p>
+<p t="26910" d="2050" w="1" a="1">
+</p>
+<p t="26920" d="3880" w="1"><s ac="0">and</s><s t="160" ac="0"> sort</s><s t="480" ac="0"> them</s><s t="640" ac="0"> into</s><s t="920" ac="0"> groups</s><s t="1240" ac="0"> by</s><s t="1480" ac="0"> key</s><s t="1880" ac="0"> then</s></p>
+<p t="28950" d="1850" w="1" a="1">
+</p>
+<p t="28960" d="3799" w="1"><s ac="0">reduce</s><s t="399" ac="0"> each</s><s t="600" ac="0"> group</s><s t="840" ac="0"> to</s><s t="1000" ac="0"> to</s><s t="1120" ac="0"> compute</s><s t="1399" ac="0"> a</s><s t="1520" ac="0"> final</s></p>
+<p t="30790" d="1969" w="1" a="1">
+</p>
+<p t="30800" d="4240" w="1"><s ac="0">result</s><s t="559" ac="0"> this</s><s t="680" ac="0"> allowed</s><s t="1000" ac="0"> large</s><s t="1319" ac="0"> data</s><s t="1560" ac="0"> sets</s><s t="1840" ac="0"> to</s></p>
+<p t="32749" d="2291" w="1" a="1">
+</p>
+<p t="32759" d="3761" w="1"><s ac="0">be</s><s t="161" ac="0"> distributed</s><s t="761" ac="0"> across</s><s t="1081" ac="0"> multiple</s><s t="1441" ac="0"> machines</s></p>
+<p t="35030" d="1490" w="1" a="1">
+</p>
+<p t="35040" d="4120" w="1"><s ac="0">but</s><s t="160" ac="0"> there</s><s t="240" ac="0"> was</s><s t="400" ac="0"> still</s><s t="560" ac="0"> a</s><s t="679" ac="0"> huge</s><s t="880" ac="0"> bottleneck</s></p>
+<p t="36510" d="2650" w="1" a="1">
+</p>
+<p t="36520" d="4440" w="1"><s ac="0">caused</s><s t="320" ac="0"> by</s><s t="520" ac="0"> dis</s><s t="800" ac="0"> iio</s><s t="1359" ac="0"> aache</s><s t="1800" ac="0"> spark</s><s t="2080" ac="0"> fixed</s><s t="2440" ac="0"> this</s></p>
+<p t="39150" d="1810" w="1" a="1">
+</p>
+<p t="39160" d="3399" w="1"><s ac="0">by</s><s t="160" ac="0"> doing</s><s t="440" ac="0"> most</s><s t="600" ac="0"> of</s><s t="719" ac="0"> its</s><s t="879" ac="0"> work</s><s t="1120" ac="0"> in</s><s t="1280" ac="0"> memory</s></p>
+<p t="40950" d="1609" w="1" a="1">
+</p>
+<p t="40960" d="3599" w="1"><s ac="0">instead</s><s t="279" ac="0"> of</s><s t="360" ac="0"> reading</s><s t="680" ac="0"> from</s><s t="960" ac="0"> disk</s><s t="1360" ac="0"> which</s><s t="1480" ac="0"> can</s></p>
+<p t="42549" d="2010" w="1" a="1">
+</p>
+<p t="42559" d="4041" w="1"><s ac="0">be</s><s t="160" ac="0"> up</s><s t="281" ac="0"> to</s><s t="601" ac="0"> 100</s><s t="881" ac="0"> times</s><s t="1201" ac="0"> faster</s><s t="1641" ac="0"> and</s><s t="1761" ac="0"> that&#39;s</s><s t="1881" ac="0"> a</s></p>
+<p t="44549" d="2051" w="1" a="1">
+</p>
+<p t="44559" d="4121" w="1"><s ac="0">game</s><s t="241" ac="0"> Cher</s><s t="561" ac="0"> for</s><s t="801" ac="0"> big</s><s t="1041" ac="0"> data</s><s t="1320" ac="0"> analytics</s><s t="1881" ac="0"> and</s></p>
+<p t="46590" d="2090" w="1" a="1">
+</p>
+<p t="46600" d="4520" w="1"><s ac="0">machine</s><s t="279" ac="0"> learning</s><s t="880" ac="0"> it&#39;s</s><s t="1000" ac="0"> used</s><s t="1320" ac="0"> by</s><s t="1520" ac="0"> Amazon</s><s t="1920" ac="0"> to</s></p>
+<p t="48670" d="2450" w="1" a="1">
+</p>
+<p t="48680" d="4719" w="1"><s ac="0">analyze</s><s t="440" ac="0"> e-commerce</s><s t="1000" ac="0"> data</s><s t="1559" ac="0"> by</s><s t="1719" ac="0"> NASA&#39;s</s><s t="2199" ac="0"> jet</s></p>
+<p t="51110" d="2289" w="1" a="1">
+</p>
+<p t="51120" d="4560" w="1"><s ac="0">propulsion</s><s t="480" ac="0"> lab</s><s t="759" ac="0"> to</s><s t="1000" ac="0"> analyze</s><s t="1439" ac="0"> deep</s><s t="1720" ac="0"> space</s></p>
+<p t="53389" d="2291" w="1" a="1">
+</p>
+<p t="53399" d="4201" w="1"><s ac="0">along</s><s t="241" ac="0"> with</s><s t="401" ac="0"> 80%</s><s t="960" ac="0"> of</s><s t="1081" ac="0"> Fortune</s><s t="1441" ac="0"> 500</s><s t="1881" ac="0"> companies</s></p>
+<p t="55670" d="1930" w="1" a="1">
+</p>
+<p t="55680" d="3839" w="1"><s ac="0">to</s><s t="320" ac="0"> process</s><s t="640" ac="0"> all</s><s t="760" ac="0"> their</s><s t="960" ac="0"> data</s><s t="1480" ac="0"> despite</s><s t="1760" ac="0"> its</s></p>
+<p t="57590" d="1929" w="1" a="1">
+</p>
+<p t="57600" d="3919" w="1"><s ac="0">reputation</s><s t="560" ac="0"> for</s><s t="880" ac="0"> distributed</s><s t="1439" ac="0"> big</s><s t="1680" ac="0"> data</s></p>
+<p t="59509" d="2010" w="1" a="1">
+</p>
+<p t="59519" d="3761" w="1"><s ac="0">processing</s><s t="801" ac="0"> you</s><s t="921" ac="0"> can</s><s t="1081" ac="0"> easily</s><s t="1360" ac="0"> run</s><s t="1601" ac="0"> Apache</s></p>
+<p t="61509" d="1771" w="1" a="1">
+</p>
+<p t="61519" d="4121" w="1"><s ac="0">spark</s><s t="321" ac="0"> locally</s><s t="680" ac="0"> on</s><s t="761" ac="0"> your</s><s t="880" ac="0"> own</s><s t="1081" ac="0"> machine</s><s t="1601" ac="0"> it&#39;s</s></p>
+<p t="63270" d="2370" w="1" a="1">
+</p>
+<p t="63280" d="4440" w="1"><s ac="0">written</s><s t="239" ac="0"> in</s><s t="439" ac="0"> Java</s><s t="760" ac="0"> and</s><s t="919" ac="0"> runs</s><s t="1159" ac="0"> on</s><s t="1279" ac="0"> the</s><s t="1400" ac="0"> jvm</s><s t="2239" ac="0"> but</s></p>
+<p t="65630" d="2090" w="1" a="1">
+</p>
+<p t="65640" d="4680" w="1"><s ac="0">its</s><s t="200" ac="0"> apis</s><s t="680" ac="0"> can</s><s t="839" ac="0"> be</s><s t="960" ac="0"> used</s><s t="1240" ac="0"> with</s><s t="1400" ac="0"> wrappers</s><s t="1799" ac="0"> for</s></p>
+<p t="67710" d="2610" w="1" a="1">
+</p>
+<p t="67720" d="4439" w="1"><s ac="0">python</s><s t="560" ac="0"> SQL</s><s t="1160" ac="0"> and</s><s t="1360" ac="0"> many</s><s t="1600" ac="0"> other</s><s t="1800" ac="0"> languages</s><s t="2439" ac="0"> to</s></p>
+<p t="70310" d="1849" w="1" a="1">
+</p>
+<p t="70320" d="3920" w="1"><s ac="0">get</s><s t="159" ac="0"> started</s><s t="680" ac="0"> install</s><s t="1040" ac="0"> it</s><s t="1479" ac="0"> then</s><s t="1640" ac="0"> let&#39;s</s></p>
+<p t="72149" d="2091" w="1" a="1">
+</p>
+<p t="72159" d="4921" w="1"><s ac="0">imagine</s><s t="401" ac="0"> we</s><s t="561" ac="0"> have</s><s t="721" ac="0"> a</s><s t="881" ac="0"> CSV</s><s t="1441" ac="0"> file</s><s t="1681" ac="0"> with</s><s t="1841" ac="0"> four</s></p>
+<p t="74230" d="2850" w="1" a="1">
+</p>
+<p t="74240" d="4720" w="1"><s ac="0">columns</s><s t="480" ac="0"> for</s><s t="800" ac="0"> City</s><s t="1280" ac="0"> population</s><s t="2239" ac="0"> latitude</s><s t="2680" ac="0"> and</s></p>
+<p t="77070" d="1890" w="1" a="1">
+</p>
+<p t="77080" d="3440" w="1"><s ac="0">longitude</s><s t="600" ac="0"> and</s><s t="719" ac="0"> our</s><s t="880" ac="0"> boss</s><s t="1079" ac="0"> wants</s><s t="1320" ac="0"> us</s><s t="1440" ac="0"> to</s><s t="1640" ac="0"> find</s></p>
+<p t="78950" d="1570" w="1" a="1">
+</p>
+<p t="78960" d="3640" w="1"><s ac="0">the</s><s t="120" ac="0"> city</s><s t="360" ac="0"> with</s><s t="479" ac="0"> the</s><s t="600" ac="0"> biggest</s><s t="1000" ac="0"> population</s></p>
+<p t="80510" d="2090" w="1" a="1">
+</p>
+<p t="80520" d="3840" w="1"><s ac="0">between</s><s t="279" ac="0"> the</s><s t="440" ac="0"> tropics</s><s t="1160" ac="0"> the</s><s t="1279" ac="0"> first</s><s t="1520" ac="0"> step</s><s t="1760" ac="0"> is</s><s t="1880" ac="0"> to</s></p>
+<p t="82590" d="1770" w="1" a="1">
+</p>
+<p t="82600" d="3519" w="1"><s ac="0">initialize</s><s t="479" ac="0"> a</s><s t="640" ac="0"> session</s><s t="1159" ac="0"> and</s><s t="1240" ac="0"> then</s><s t="1440" ac="0"> load</s><s t="1640" ac="0"> the</s></p>
+<p t="84350" d="1769" w="1" a="1">
+</p>
+<p t="84360" d="3759" w="1"><s ac="0">data</s><s t="240" ac="0"> into</s><s t="480" ac="0"> memory</s><s t="920" ac="0"> the</s><s t="1040" ac="0"> spark</s><s t="1320" ac="0"> will</s><s t="1480" ac="0"> take</s><s t="1640" ac="0"> the</s></p>
+<p t="86109" d="2010" w="1" a="1">
+</p>
+<p t="86119" d="3801" w="1"><s ac="0">spreadsheet</s><s t="601" ac="0"> and</s><s t="761" ac="0"> create</s><s t="960" ac="0"> a</s><s t="1121" ac="0"> data</s><s t="1401" ac="0"> frame</s></p>
+<p t="88109" d="1811" w="1" a="1">
+</p>
+<p t="88119" d="3360" w="1"><s ac="0">which</s><s t="161" ac="0"> turns</s><s t="441" ac="0"> the</s><s t="601" ac="0"> columns</s><s t="921" ac="0"> and</s><s t="1081" ac="0"> rows</s><s t="1360" ac="0"> into</s><s t="1561" ac="0"> a</s></p>
+<p t="89910" d="1569" w="1" a="1">
+</p>
+<p t="89920" d="3680" w="1"><s ac="0">collection</s><s t="320" ac="0"> of</s><s t="519" ac="0"> objects</s><s t="1080" ac="0"> they</s><s t="1199" ac="0"> can</s><s t="1320" ac="0"> be</s></p>
+<p t="91469" d="2131" w="1" a="1">
+</p>
+<p t="91479" d="3801" w="1"><s ac="0">processed</s><s t="481" ac="0"> across</s><s t="841" ac="0"> distributed</s><s t="1361" ac="0"> nodes</s><s t="1920" ac="0"> from</s></p>
+<p t="93590" d="1690" w="1" a="1">
+</p>
+<p t="93600" d="4080" w="1"><s ac="0">here</s><s t="120" ac="0"> we</s><s t="199" ac="0"> can</s><s t="360" ac="0"> apply</s><s t="680" ac="0"> transformations</s><s t="1360" ac="0"> to</s><s t="1519" ac="0"> the</s></p>
+<p t="95270" d="2410" w="1" a="1">
+</p>
+<p t="95280" d="4199" w="1"><s ac="0">data</s><s t="280" ac="0"> frame</s><s t="720" ac="0"> by</s><s t="839" ac="0"> chaining</s><s t="1320" ac="0"> method</s><s t="1640" ac="0"> calls</s><s t="2240" ac="0"> like</s></p>
+<p t="97670" d="1809" w="1" a="1">
+</p>
+<p t="97680" d="3799" w="1"><s ac="0">in</s><s t="119" ac="0"> this</s><s t="360" ac="0"> case</s><s t="560" ac="0"> we</s><s t="680" ac="0"> want</s><s t="840" ac="0"> to</s><s t="1000" ac="0"> filter</s><s t="1399" ac="0"> the</s><s t="1520" ac="0"> data</s></p>
+<p t="99469" d="2010" w="1" a="1">
+</p>
+<p t="99479" d="3960" w="1"><s ac="0">frame</s><s t="320" ac="0"> to</s><s t="521" ac="0"> exclude</s><s t="920" ac="0"> cities</s><s t="1361" ac="0"> outside</s><s t="1721" ac="0"> of</s><s t="1881" ac="0"> the</s></p>
+<p t="101469" d="1970" w="1" a="1">
+</p>
+<p t="101479" d="3920" w="1"><s ac="0">tropics</s><s t="801" ac="0"> that</s><s t="960" ac="0"> transformation</s><s t="1561" ac="0"> will</s><s t="1761" ac="0"> happen</s></p>
+<p t="103429" d="1970" w="1" a="1">
+</p>
+<p t="103439" d="4441" w="1"><s ac="0">in</s><s t="161" ac="0"> memory</s><s t="761" ac="0"> then</s><s t="881" ac="0"> we</s><s t="1000" ac="0"> can</s><s t="1121" ac="0"> order</s><s t="1401" ac="0"> the</s><s t="1561" ac="0"> results</s></p>
+<p t="105389" d="2491" w="1" a="1">
+</p>
+<p t="105399" d="4320" w="1"><s ac="0">by</s><s t="201" ac="0"> population</s><s t="1080" ac="0"> and</s><s t="1241" ac="0"> finally</s><s t="1641" ac="0"> use</s><s t="1921" ac="0"> first</s><s t="2320" ac="0"> to</s></p>
+<p t="107870" d="1849" w="1" a="1">
+</p>
+<p t="107880" d="4199" w="1"><s ac="0">grab</s><s t="279" ac="0"> the</s><s t="400" ac="0"> largest</s><s t="760" ac="0"> tropical</s><s t="1199" ac="0"> City</s><s t="1559" ac="0"> to</s><s t="1720" ac="0"> the</s></p>
+<p t="109709" d="2370" w="1" a="1">
+</p>
+<p t="109719" d="4201" w="1"><s ac="0">city</s><s t="241" ac="0"> of</s><s t="440" ac="0"> Mexico</s><s t="881" ac="0"> City</s><s t="1481" ac="0"> pretty</s><s t="1720" ac="0"> cool</s><s t="2161" ac="0"> and</s><s t="2281" ac="0"> if</s></p>
+<p t="112069" d="1851" w="1" a="1">
+</p>
+<p t="112079" d="3601" w="1"><s ac="0">you&#39;re</s><s t="161" ac="0"> working</s><s t="441" ac="0"> with</s><s t="561" ac="0"> a</s><s t="720" ac="0"> SQL</s><s t="1121" ac="0"> database</s><s t="1680" ac="0"> you</s></p>
+<p t="113910" d="1770" w="1" a="1">
+</p>
+<p t="113920" d="3760" w="1"><s ac="0">can</s><s t="159" ac="0"> easily</s><s t="479" ac="0"> use</s><s t="760" ac="0"> that</s><s t="920" ac="0"> data</s><s t="1199" ac="0"> directly</s></p>
+<p t="115670" d="2010" w="1" a="1">
+</p>
+<p t="115680" d="4200" w="1"><s ac="0">instead</s><s t="280" ac="0"> of</s><s t="399" ac="0"> the</s><s t="520" ac="0"> data</s><s t="759" ac="0"> frame</s><s t="1000" ac="0"> API</s><s t="1680" ac="0"> and</s><s t="1840" ac="0"> when</s></p>
+<p t="117670" d="2210" w="1" a="1">
+</p>
+<p t="117680" d="4320" w="1"><s ac="0">working</s><s t="280" ac="0"> with</s><s t="479" ac="0"> massive</s><s t="840" ac="0"> data</s><s t="1119" ac="0"> sets</s><s t="1479" ac="0"> it</s><s t="1640" ac="0"> Sparks</s></p>
+<p t="119870" d="2130" w="1" a="1">
+</p>
+<p t="119880" d="3960" w="1"><s ac="0">cluster</s><s t="279" ac="0"> manager</s><s t="720" ac="0"> or</s><s t="879" ac="0"> tools</s><s t="1199" ac="0"> like</s><s t="1360" ac="0"> kubernetes</s></p>
+<p t="121990" d="1850" w="1" a="1">
+</p>
+<p t="122000" d="3719" w="1"><s ac="0">can</s><s t="119" ac="0"> scale</s><s t="439" ac="0"> this</s><s t="560" ac="0"> workload</s><s t="1039" ac="0"> horizontally</s></p>
+<p t="123830" d="1889" w="1" a="1">
+</p>
+<p t="123840" d="3360" w="1"><s ac="0">across</s><s t="279" ac="0"> an</s><s t="400" ac="0"> unlimited</s><s t="879" ac="0"> number</s><s t="1120" ac="0"> of</s><s t="1239" ac="0"> machines</s></p>
+<p t="125709" d="1491" w="1" a="1">
+</p>
+<p t="125719" d="3520" w="1"><s ac="0">but</s><s t="121" ac="0"> when</s><s t="201" ac="0"> it</s><s t="320" ac="0"> comes</s><s t="481" ac="0"> to</s><s t="601" ac="0"> machine</s><s t="881" ac="0"> learning</s></p>
+<p t="127190" d="2049" w="1" a="1">
+</p>
+<p t="127200" d="4240" w="1"><s ac="0">spark</s><s t="400" ac="0"> also</s><s t="720" ac="0"> has</s><s t="880" ac="0"> a</s><s t="1039" ac="0"> secret</s><s t="1399" ac="0"> weapon</s><s t="1800" ac="0"> called</s></p>
+<p t="129229" d="2211" w="1" a="1">
+</p>
+<p t="129239" d="3961" w="1"><s ac="0">MLB</s><s t="761" ac="0"> let&#39;s</s><s t="921" ac="0"> build</s><s t="1121" ac="0"> a</s><s t="1240" ac="0"> predictive</s><s t="1640" ac="0"> model</s><s t="2080" ac="0"> by</s></p>
+<p t="131430" d="1770" w="1" a="1">
+</p>
+<p t="131440" d="3519" w="1"><s ac="0">first</s><s t="200" ac="0"> bringing</s><s t="480" ac="0"> in</s><s t="680" ac="0"> Vector</s><s t="1040" ac="0"> assembler</s><s t="1600" ac="0"> to</s></p>
+<p t="133190" d="1769" w="1" a="1">
+</p>
+<p t="133200" d="3560" w="1"><s ac="0">merge</s><s t="280" ac="0"> multiple</s><s t="640" ac="0"> columns</s><s t="1039" ac="0"> into</s><s t="1280" ac="0"> a</s><s t="1440" ac="0"> vector</s></p>
+<p t="134949" d="1811" w="1" a="1">
+</p>
+<p t="134959" d="3801" w="1"><s ac="0">column</s><s t="441" ac="0"> then</s><s t="560" ac="0"> we</s><s t="640" ac="0"> can</s><s t="761" ac="0"> split</s><s t="1081" ac="0"> it</s><s t="1201" ac="0"> up</s><s t="1521" ac="0"> into</s></p>
+<p t="136750" d="2010" w="1" a="1">
+</p>
+<p t="136760" d="3720" w="1"><s ac="0">training</s><s t="440" ac="0"> and</s><s t="600" ac="0"> testing</s><s t="1040" ac="0"> data</s><s t="1320" ac="0"> frames</s><s t="1800" ac="0"> from</s></p>
+<p t="138750" d="1730" w="1" a="1">
+</p>
+<p t="138760" d="3199" w="1"><s ac="0">there</s><s t="199" ac="0"> spark</s><s t="640" ac="0"> has</s><s t="839" ac="0"> a</s><s t="1000" ac="0"> wide</s><s t="1240" ac="0"> variety</s><s t="1600" ac="0"> of</s></p>
+<p t="140470" d="1489" w="1" a="1">
+</p>
+<p t="140480" d="4039" w="1"><s ac="0">different</s><s t="280" ac="0"> algorithms</s><s t="880" ac="0"> to</s><s t="1080" ac="0"> handle</s></p>
+<p t="141949" d="2570" w="1" a="1">
+</p>
+<p t="141959" d="4401" w="1"><s ac="0">classification</s><s t="1000" ac="0"> regression</s><s t="1681" ac="0"> clustering</s><s t="2401" ac="0"> and</s></p>
+<p t="144509" d="1851" w="1" a="1">
+</p>
+<p t="144519" d="3881" w="1"><s ac="0">so</s><s t="201" ac="0"> on</s><s t="561" ac="0"> all</s><s t="681" ac="0"> of</s><s t="800" ac="0"> which</s><s t="961" ac="0"> can</s><s t="1080" ac="0"> be</s><s t="1201" ac="0"> trained</s><s t="1561" ac="0"> in</s><s t="1681" ac="0"> a</s></p>
+<p t="146350" d="2050" w="1" a="1">
+</p>
+<p t="146360" d="3720" w="1"><s ac="0">distributed</s><s t="560" ac="0"> system</s><s t="1000" ac="0"> congratulations</s><s t="1959" ac="0"> you</s></p>
+<p t="148390" d="1690" w="1" a="1">
+</p>
+<p t="148400" d="3320" w="1"><s ac="0">can</s><s t="160" ac="0"> now</s><s t="320" ac="0"> train</s><s t="680" ac="0"> large</s><s t="960" ac="0"> scale</s><s t="1199" ac="0"> Ma</s><s t="1479" ac="0"> machine</s></p>
+<p t="150070" d="1650" w="1" a="1">
+</p>
+<p t="150080" d="4159" w="1"><s ac="0">learning</s><s t="280" ac="0"> models</s><s t="840" ac="0"> this</s><s t="920" ac="0"> has</s><s t="1040" ac="0"> been</s><s t="1159" ac="0"> a</s><s t="1320" ac="0"> patchy</s></p>
+<p t="151710" d="2529" w="1" a="1">
+</p>
+<p t="151720" d="4000" w="1"><s ac="0">spark</s><s t="400" ac="0"> in</s><s t="840" ac="0"> 100</s><s t="1120" ac="0"> seconds</s><s t="1680" ac="0"> but</s><s t="1840" ac="0"> before</s><s t="2159" ac="0"> one</s><s t="2360" ac="0"> can</s></p>
+<p t="154229" d="1491" w="1" a="1">
+</p>
+<p t="154239" d="3481" w="1"><s ac="0">truly</s><s t="321" ac="0"> harness</s><s t="681" ac="0"> the</s><s t="761" ac="0"> full</s><s t="1000" ac="0"> potential</s><s t="1360" ac="0"> of</s></p>
+<p t="155710" d="2010" w="1" a="1">
+</p>
+<p t="155720" d="3720" w="1"><s ac="0">spark</s><s t="440" ac="0"> one</s><s t="599" ac="0"> must</s><s t="799" ac="0"> have</s><s t="920" ac="0"> a</s><s t="1040" ac="0"> solid</s><s t="1360" ac="0"> foundation</s></p>
+<p t="157710" d="1730" w="1" a="1">
+</p>
+<p t="157720" d="3560" w="1"><s ac="0">and</s><s t="239" ac="0"> math</s><s t="480" ac="0"> and</s><s t="720" ac="0"> problem</s><s t="1000" ac="0"> solving</s><s t="1439" ac="0"> and</s><s t="1519" ac="0"> you</s><s t="1599" ac="0"> can</s></p>
+<p t="159430" d="1850" w="1" a="1">
+</p>
+<p t="159440" d="3840" w="1"><s ac="0">start</s><s t="200" ac="0"> building</s><s t="560" ac="0"> that</s><s t="760" ac="0"> foundation</s><s t="1240" ac="0"> for</s><s t="1439" ac="0"> free</s></p>
+<p t="161270" d="2010" w="1" a="1">
+</p>
+<p t="161280" d="3640" w="1"><s ac="0">right</s><s t="200" ac="0"> now</s><s t="560" ac="0"> thanks</s><s t="760" ac="0"> to</s><s t="920" ac="0"> this</s><s t="1080" ac="0"> video</s><s t="1440" ac="0"> sponsor</s></p>
+<p t="163270" d="1650" w="1" a="1">
+</p>
+<p t="163280" d="3319" w="1"><s ac="0">brilliant</s><s t="560" ac="0"> brilliant&#39;s</s><s t="1080" ac="0"> platform</s><s t="1480" ac="0"> will</s></p>
+<p t="164910" d="1689" w="1" a="1">
+</p>
+<p t="164920" d="3679" w="1"><s ac="0">introduce</s><s t="399" ac="0"> you</s><s t="520" ac="0"> to</s><s t="679" ac="0"> essential</s><s t="1120" ac="0"> programming</s></p>
+<p t="166589" d="2010" w="1" a="1">
+</p>
+<p t="166599" d="3920" w="1"><s ac="0">Concepts</s><s t="720" ac="0"> but</s><s t="920" ac="0"> most</s><s t="1161" ac="0"> importantly</s><s t="1841" ac="0"> the</s></p>
+<p t="168589" d="1930" w="1" a="1">
+</p>
+<p t="168599" d="4481" w="1"><s ac="0">Hands-On</s><s t="560" ac="0"> exercises</s><s t="1201" ac="0"> will</s><s t="1401" ac="0"> develop</s><s t="1761" ac="0"> your</s></p>
+<p t="170509" d="2571" w="1" a="1">
+</p>
+<p t="170519" d="4080" w="1"><s ac="0">brain</s><s t="521" ac="0"> to</s><s t="800" ac="0"> recognize</s><s t="1401" ac="0"> and</s><s t="1601" ac="0"> solve</s><s t="2000" ac="0"> complex</s></p>
+<p t="173070" d="1529" w="1" a="1">
+</p>
+<p t="173080" d="3799" w="1"><s ac="0">problems</s><s t="560" ac="0"> that</s><s t="799" ac="0"> developers</s><s t="1239" ac="0"> need</s><s t="1400" ac="0"> to</s></p>
+<p t="174589" d="2290" w="1" a="1">
+</p>
+<p t="174599" d="4201" w="1"><s ac="0">overcome</s><s t="441" ac="0"> on</s><s t="560" ac="0"> a</s><s t="681" ac="0"> daily</s><s t="1041" ac="0"> basis</s><s t="1601" ac="0"> best</s><s t="1761" ac="0"> of</s><s t="1920" ac="0"> all</s></p>
+<p t="176869" d="1931" w="1" a="1">
+</p>
+<p t="176879" d="3601" w="1"><s ac="0">every</s><s t="241" ac="0"> lesson</s><s t="601" ac="0"> is</s><s t="841" ac="0"> concise</s><s t="1201" ac="0"> and</s><s t="1360" ac="0"> rewarding</s></p>
+<p t="178790" d="1690" w="1" a="1">
+</p>
+<p t="178800" d="3480" w="1"><s ac="0">but</s><s t="120" ac="0"> by</s><s t="280" ac="0"> investing</s><s t="680" ac="0"> just</s><s t="799" ac="0"> a</s><s t="1040" ac="0"> few</s><s t="1200" ac="0"> minutes</s><s t="1439" ac="0"> each</s></p>
+<p t="180470" d="1810" w="1" a="1">
+</p>
+<p t="180480" d="3440" w="1"><s ac="0">day</s><s t="320" ac="0"> you&#39;ll</s><s t="520" ac="0"> develop</s><s t="920" ac="0"> habits</s><s t="1280" ac="0"> that</s><s t="1399" ac="0"> can</s><s t="1560" ac="0"> level</s></p>
+<p t="182270" d="1650" w="1" a="1">
+</p>
+<p t="182280" d="3679" w="1"><s ac="0">up</s><s t="160" ac="0"> your</s><s t="319" ac="0"> programming</s><s t="760" ac="0"> skills</s><s t="1120" ac="0"> for</s><s t="1360" ac="0"> the</s><s t="1480" ac="0"> rest</s></p>
+<p t="183910" d="2049" w="1" a="1">
+</p>
+<p t="183920" d="3879" w="1"><s ac="0">of</s><s t="120" ac="0"> your</s><s t="360" ac="0"> life</s><s t="800" ac="0"> and</s><s t="920" ac="0"> you</s><s t="1039" ac="0"> can</s><s t="1160" ac="0"> do</s><s t="1319" ac="0"> it</s><s t="1480" ac="0"> anywhere</s></p>
+<p t="185949" d="1850" w="1" a="1">
+</p>
+<p t="185959" d="3961" w="1"><s ac="0">even</s><s t="241" ac="0"> from</s><s t="401" ac="0"> your</s><s t="560" ac="0"> phone</s><s t="961" ac="0"> to</s><s t="1121" ac="0"> try</s><s t="1401" ac="0"> everything</s></p>
+<p t="187789" d="2131" w="1" a="1">
+</p>
+<p t="187799" d="5080" w="1"><s ac="0">brilliant</s><s t="440" ac="0"> has</s><s t="601" ac="0"> to</s><s t="800" ac="0"> offer</s><s t="1080" ac="0"> for</s><s t="1321" ac="0"> free</s><s t="1601" ac="0"> for</s><s t="1761" ac="0"> 30</s></p>
+<p t="189910" d="2969" w="1" a="1">
+</p>
+<p t="189920" d="5360" w="1"><s ac="0">days</s><s t="440" ac="0"> visit</s><s t="760" ac="0"> brilliant.org</s><s t="1840" ac="0"> fireship</s><s t="2840" ac="0"> or</s></p>
+<p t="192869" d="2411" w="1" a="1">
+</p>
+<p t="192879" d="4280" w="1"><s ac="0">scan</s><s t="280" ac="0"> this</s><s t="440" ac="0"> QR</s><s t="801" ac="0"> code</s><s t="1080" ac="0"> for</s><s t="1321" ac="0"> 20%</s><s t="1961" ac="0"> off</s><s t="2201" ac="0"> their</s></p>
+<p t="195270" d="1889" w="1" a="1">
+</p>
+<p t="195280" d="3480" w="1"><s ac="0">premium</s><s t="440" ac="0"> annual</s><s t="800" ac="0"> subscription</s><s t="1440" ac="0"> thanks</s><s t="1640" ac="0"> for</s></p>
+<p t="197149" d="1611" w="1" a="1">
+</p>
+<p t="197159" d="4000" w="1"><s ac="0">watching</s><s t="481" ac="0"> and</s><s t="601" ac="0"> I</s><s t="681" ac="0"> will</s><s t="841" ac="0"> see</s><s t="1000" ac="0"> you</s><s t="1160" ac="0"> in</s><s t="1281" ac="0"> the</s><s t="1440" ac="0"> next</s></p>
+<p t="198750" d="2409" w="1" a="1">
+</p>
+<p t="198760" d="2399" w="1"><s ac="0">one</s></p>
+</body>
+</timedtext>
